@@ -57,7 +57,7 @@ source_scope: Warframe 国际服
 | Sangodae | 霜花 | Narin 被动。 |
 | Yuvan Peak | 青春峰顶 | 更新 44 地点。 |
 | The Icebind | 冰封羁绊 | 更新 44.1 的六人任务。 |
-| Melica’s Lab | 梅丽卡的实验室 | 更新 44 地点。 |
+| Melica’s Lab | 梅丽卡的实验室 | 更新 44 地点。场景物品名另用“梅利卡”。 |
 | Entropic Eximus | 熵之卓越者 | 敌人类型。 |
 | Atragraph Mods | 墨染 Mod | Mod 类别。 |
 | Road to Tau | 通往 Tau 星系之路 | 活动名。 |
@@ -73,11 +73,396 @@ source_scope: Warframe 国际服
 | Takedown | 围剿 | 仅限 Brysko 技能名。 |
 | Blood Gambit | 血腥赌局 | Brysko 技能。 |
 | Corecracker | 破核 | Brysko 技能。 |
-| Vondar | 万噩 | 更新 45 装备。 |
-| Dabormu | 达博姆 | 更新 45 装备。 |
+| Vondar | 万噩 | 更新 45 主武器，霰弹枪。 |
+| Dabormu | 达博姆 | 更新 45 近战武器，拐刃。 |
 | Rend | 撕裂 | 更新 45 伤害类型，区别于 Slash（切割）。 |
 | Marrow | 穿骨 | 更新 45 伤害类型，区别于 Puncture（穿刺）。 |
-| Bind | 拘束 | 更新 45 伤害类型，按键设置中仍译“绑定”。 |
+| Bind | 拘束 | 更新 45 伤害类型，亦见“束缚”。冰封羁绊中译“羁绊”，按键设置中译“绑定”。 |
+
+补充来源：[更新 45 英文说明](https://www.warframe.com/en/patch-notes/pc/45-0-0) · [简中说明](https://forums.warframe.com/topic/1534725-更新-45：《tau》/) · [更新 44](https://www.warframe.com/en/patch-notes/pc/44-0-0) · [44.1](https://www.warframe.com/en/patch-notes/pc/44-1-0) · [44 简中](https://forums.warframe.com/topic/1524187-%E6%9B%B4%E6%96%B0-44%EF%BC%9A%E3%80%8Anarin-%E7%9A%84%E5%86%B0%E5%88%83%E3%80%8B/) · [44.1 简中](https://forums.warframe.com/topic/1527306-%E3%80%8Anarin-%E7%9A%84%E5%86%B0%E5%88%83%E3%80%8B%EF%BC%9A%E5%86%B0%E5%B0%81%E7%BE%81%E7%BB%8A%EF%BC%9A%E6%9B%B4%E6%96%B0-4410/)。物品、节点、Mod 和赋能按 DE Public Export 的 [英文索引](https://origin.warframe.com/PublicExport/index_en.txt.lzma) 与 [简中索引](https://origin.warframe.com/PublicExport/index_zh.txt.lzma) 中同一 uniqueName 配对。表中也收录本期攻略会提到的已有物品。
+
+
+### 熔城 · 枢纽、人物与集团
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Manifold 90-BF | 万生巢 90-BF | 报童为普利克斯。英文偶见 BF-90。 |
+| Elder Rustgarden | 长者锈园 | 报童为普拉克斯。 |
+| Industrial Plantux | 工业园区 | 万生巢所在区域。 |
+| Slum Locorda | 洛科达贫民窟 | 长者锈园所在区域。 |
+| New Caradosi | 新卡拉多西 | 终绽休息室所在区域。 |
+| Larynde | 拉琳德 | 终绽休息室赏金任务。 |
+| Takkatamma | 塔卡塔玛 | 终绽休息室商人。 |
+| Garvon | 加尔文 | 兑换集团奖章。 |
+| Ikkilyst | 伊基利斯特 | 万生巢赏金任务。 |
+| Vyathan | 维亚坦 | 万生巢商人。 |
+| The Fonties | 报童 | 三名报摊经营者的统称。 |
+| Urxon | 乌克森 | 终绽休息室报童。 |
+| Plix | 普利克斯 | 万生巢报童，注意与 Plax 区分。 |
+| Plax | 普拉克斯 | 长者锈园报童。 |
+| Fornax Alliance Syndicate | 熔城联盟集团 | 简称熔城联盟。 |
+| Curiosity | 奇闻 | 熔城联盟等级 1。 |
+| Blockbuster | 传奇人物 | 熔城联盟等级 5。 |
+| Scandal at the Lastbloom | 终绽丑闻 | 《熔城线报》勒索案。 |
+| The Hauler’s Debt | 运输队的债务 | 谋杀案，装饰品名中也写作 The Haulers’ Debt。 |
+| The First Block | 初代缸体 | 《熔城线报》案件名。 |
+
+### 熔城 · 任务、敌人与头奖
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| The Ringway | 环道 | 熔城交通路线。 |
+| Fornax Drowners | 熔城溺亡帮 | 敌对派系，简称溺亡帮。 |
+| Black Rain | 黑雨 | 熔城天气事件。 |
+| Hive-Drowned | 巢溺 | 敌人状态，区别于派系名。 |
+| Fornax Vulchies | 熔城秃鹫 | 黑雨期间出现。 |
+| Grapple Mercy Kill | 抓钩怜悯之击 | 特定空中敌人的处决提示。 |
+| Jeldrin & Zoff | 杰德琳和佐芙 | 熔城刺杀目标。简中说明另有“佐夫和杰尔德林”，同片统一用目录译名。 |
+| Three-Eyed Jester | 三眼小丑 | 熔城互动装置。 |
+| Jackpot Weapon | 头奖武器 | 三眼小丑奖励。 |
+| Jackpot Akmagnus | 头奖·麦格努斯双枪 | 头奖版本。 |
+| Jackpot Exergis | 头奖·晶能放射器 | 头奖版本。 |
+| Jackpot Tonkor | 头奖·征服榴炮 | 头奖版本。 |
+| Jackpot Twin Rogga | 头奖·双子罗格 | 头奖版本。 |
+| Jackpot Vondar | 头奖·万噩 | 区别于普通万噩。 |
+
+### 熔城 · 波陶牌、集团奖章与资源
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Fornax Alliance Ace Card | 熔城联盟 A 牌 | 集团奖章，区别于桌面装饰牌。 |
+| Fornax Alliance Jack Card | 熔城联盟 J 牌 | 集团奖章，区别于桌面装饰牌。 |
+| Fornax Alliance Joker Card | 熔城联盟小丑牌 | 集团奖章，区别于桌面装饰牌。 |
+| Fornax Alliance King Card | 熔城联盟 K 牌 | 集团奖章，区别于桌面装饰牌。 |
+| Fornax Alliance Queen Card | 熔城联盟 Q 牌 | 集团奖章，区别于桌面装饰牌。 |
+| Chimeric Distillate | 嵌合蒸馏液 | 熔城资源。 |
+| Chips | 筹码 | 熔城货币，也用于波陶牌。 |
+| Hive-Drowned Core | 巢溺核心 | 熔城资源。 |
+| Hydraulystic Fluid | 液压流体 | 熔城资源。 |
+| Lastbloom Signet | 终绽图章 | 熔城资源。 |
+| Sentient Vitalizer | Sentient 活化剂 | 熔城资源。 |
+| Universal Amniotika | 通用羊水 | 熔城资源。 |
+| One Million Chips Stake | 一百万筹码赌注 | 波陶牌赌注。 |
+
+### 熔城前注 · 三个枢纽的挑战升级
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Fornax Ante | 熔城前注 | 在报童处查看挑战与升级。 |
+| Vital Spin | 活力旋转 | 终绽休息室挑战 1，选项 1。 |
+| Tilted Jesters | 偏心小丑 | 终绽休息室挑战 1，选项 2。 |
+| Lucky Drops | 幸运掉落 | 终绽休息室挑战 2，选项 1。 |
+| Loaded Jesters | 阔绰小丑 | 终绽休息室挑战 2，选项 2。 |
+| Extended Deadline | 宽限时刻 | 终绽休息室挑战 3，选项 1。 |
+| Roll On In | 翻滚无阻 | 终绽休息室挑战 3，选项 2。 |
+| Protracted Power | 续航之力 | 终绽休息室挑战 4，选项 1。 |
+| Striking Stamina | 持久攻势 | 终绽休息室挑战 4，选项 2。 |
+| Blasted Rain | 爆裂之雨 | 终绽休息室挑战 5，选项 1。 |
+| Rain Sick | 黑雨病 | 终绽休息室挑战 5，选项 2。 |
+| Bloody Rend | 血腥撕裂 | 终绽休息室最终升级。 |
+| Street Sweeper | 街道清扫车 | 万生巢 90-BF 挑战 1，选项 1。 |
+| Road Rage | 路怒 | 万生巢 90-BF 挑战 1，选项 2。 |
+| Blown Away | 炸飞 | 万生巢 90-BF 挑战 2，选项 1。 |
+| Killer’s Crush | 致命吸引 | 万生巢 90-BF 挑战 2，选项 2。 |
+| Harder They Fall | 剧烈坠落 | 万生巢 90-BF 挑战 3，选项 1。 |
+| Precision Stagger | 精确失衡 | 万生巢 90-BF 挑战 3，选项 2。 |
+| Rain Soaked | 雨水浸透 | 万生巢 90-BF 挑战 4，选项 1。 |
+| Street Thug | 街头恶棍 | 万生巢 90-BF 挑战 4，选项 2。 |
+| Alliance Brawler Support | 联盟打手支援 | 万生巢 90-BF 挑战 5，选项 1。 |
+| Alliance Ranger Support | 联盟突击队员支援 | 万生巢 90-BF 挑战 5，选项 2。 |
+| Marrow Contagion | 穿骨传染 | 万生巢 90-BF 最终升级。 |
+| Tipsy Soldatos | 醉醺醺的打手 | 长者锈园挑战 1，选项 1。 |
+| Broken Brachiolysts | 破碎狂战使 | 长者锈园挑战 1，选项 2。 |
+| Heavy Metal | 重金属 | 长者锈园挑战 2，选项 1。 |
+| Loaded Limos | 豪华礼车 | 长者锈园挑战 2，选项 2。 |
+| Anchor Acceleration | 锚定加速 | 长者锈园挑战 3，选项 1。 |
+| Anchor Infusion | 锚定滋养 | 长者锈园挑战 3，选项 2。 |
+| Eidolon Infusion | 夜灵滋养 | 长者锈园挑战 4，选项 1。 |
+| Eidolon Revitalization | 夜灵复苏 | 长者锈园挑战 4，选项 2。 |
+| Over-Under | 双管齐下 | 长者锈园挑战 5，选项 1。 |
+| Exhausted Eximus | 精疲力尽的卓越者 | 长者锈园挑战 5，选项 2。 |
+| Big Bind | 大束缚 | 长者锈园最终升级。 |
+
+### 佩里塔 · 派系、任务与星图节点
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| World-Seeder Oasis | 世界播种器绿洲 | 佩里塔枢纽。 |
+| Chief Neressh | 奈雷诗酋长 | 绿洲人物。 |
+| Catulast | 卡图拉斯特 | 绿洲人物。 |
+| Cleaving Glaive Syndicate | 裂刃部落 | 集团名，Standing 译“声望”。 |
+| Sump Dazannah | 污沼派达扎纳 | 敌对派系。 |
+| Sandstorm Survival | 沙暴生存 | 卵石节点。 |
+| Harvest | 收割 | 珊瑚石节点。 |
+| Engineer Defense | 工程师防御 | 硅石节点。 |
+| Convoy | 车队 | 玄武岩任务，官网概述也称车队防御。 |
+| Ancient Thumper | 远古重击者 | 石榴石刺杀目标。 |
+| Rare Specimens | 珍稀标本 | 用于集团兑换。 |
+| Prime Legends | Prime 传奇 | 区别于 Prime Access。 |
+| Prime Legends Relics | Prime 传奇遗物 | Prime 传奇系统。 |
+| Prime Legends Store | Prime 传奇商店 | Prime 传奇系统。 |
+| Tau Omnia Fissures | Tau 全能裂缝 | 星图活动。 |
+| Tau Steel Path | Tau 钢铁之路 | 难度语境。 |
+| Olivine | 橄榄石 | 佩里塔节点，歼灭。 |
+| Ooid | 卵石 | 佩里塔节点，沙暴生存。 |
+| Garnet | 石榴石 | 佩里塔节点，刺杀。 |
+| Silica | 硅石 | 佩里塔节点，工程师防御。 |
+| Coral | 珊瑚石 | 佩里塔节点，收割。 |
+| Basalt | 玄武岩 | 佩里塔节点，车队。 |
+| Coleoptera Lashalus | 拉沙利鞘翅虫 | 佩里塔珍稀标本。 |
+| Coprophage Feaster | 食粪饕客 | 佩里塔珍稀标本。 |
+| Blattodea Skitter | 蜚蠊疾行者 | 佩里塔珍稀标本。 |
+| Mantodea Imperatrix | 螳螂女皇 | 佩里塔珍稀标本。 |
+| Apexis Gouger | 顶级开膛手 | 佩里塔珍稀标本。 |
+| Vespidae Lashalus | 拉沙利胡蜂 | 佩里塔珍稀标本。 |
+| Anarch Inductor | 自由派感应器 | 佩里塔资源。 |
+| Distilled Lashali | 提纯拉沙利 | 佩里塔资源。 |
+| Ignia | 热火核 | Tau 资源。 |
+| Maphica | 怒火核 | Tau 资源。 |
+| Agnovidisc | 名盘 | Tau 资源。 |
+| Servoris | 军功勋章 | Tau 资源。 |
+| Laudavi | 荣誉勋章 | Tau 资源。 |
+
+### 战甲、装备与部件
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Laika | 莱卡 | Brysko 的猎犬。 |
+| Kullervo Prime | Kullervo Prime | Prime 战甲。 |
+| Citrine Prime | Citrine Prime | Prime 战甲。 |
+| Aksondol | 寒怨刺 | Narin 双枪。 |
+| Vitrica Prime | 金璃剑 Prime | Prime 近战武器。 |
+| Steflos Prime | 石晶之花 Prime | Prime 主武器。 |
+| Rauta Prime | 锐铁 Prime | Prime 主武器。 |
+| Nunchasa | 霜冥差 | Narin 弓。 |
+| Corufell Prime | 闪劫 Prime | Prime 近战武器。 |
+| Rain & Shine | 阴晴 | Tau 拳套。 |
+| Brysko Chassis | Brysko 机体 | 战甲部件。 |
+| Brysko Neuroptics | Brysko 头部神经光元 | 战甲部件。 |
+| Brysko Systems | Brysko 系统 | 战甲部件。 |
+| Narin Chassis | Narin 机体 | 战甲部件。 |
+| Narin Neuroptics | Narin 头部神经光元 | 战甲部件。 |
+| Narin Systems | Narin 系统 | 战甲部件。 |
+| Vondar Barrel | 万噩 枪管 | 武器部件。 |
+| Vondar Receiver | 万噩 枪机 | 武器部件。 |
+| Vondar Stock | 万噩 枪托 | 武器部件。 |
+| Rain & Shine Left Gauntlet | 阴晴 左拳套 | 武器部件。 |
+| Rain & Shine Right Gauntlet | 阴晴 右拳套 | 武器部件。 |
+| Entropic Kuva | 熵之赤毒 | 更新相关道具或材料。 |
+| Veiled Riven Cipher | 裂罅破解器 | 更新相关道具或材料。 |
+| Riven Splicer | 裂罅熔接器 | 更新相关道具或材料。 |
+| Chromatic Atramentum | 彩色墨痕 | 更新相关道具或材料。 |
+| Omni Forma | 全能 Forma | 更新相关道具或材料。 |
+| Moonflesh | 月华脯 | 更新相关道具或材料。 |
+
+### 配装 · Mod、战甲强化与赋能
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Evasive Recovery | 回避恢复 | 战甲 Mod。 |
+| Regenerating Vitality | 再生生命力 | 战甲 Mod。 |
+| Point Attraction | 弱点吸引 | 霰弹枪 Mod。 |
+| Death Sender | 死亡使者 | 霰弹枪 Mod。 |
+| Sensate Shell | 感知弹头 | 霰弹枪 Mod。 |
+| Overkill | 致死剂量 | 霰弹枪 Mod。 |
+| Caustic Ruinate | 腐蚀破灭 | 霰弹枪 Mod。 |
+| Sensate Claws | 感知之爪 | 野兽 Mod。 |
+| Caustic Bloodlust | 腐蚀狂怒 | 野兽 Mod。 |
+| Exploitation | 乘虚而入 | 步枪 Mod。 |
+| Sensate Rounds | 感知弹壳 | 步枪 Mod。 |
+| Focus Fire | 集中火力 | 步枪 Mod。 |
+| Caustic Induction | 腐蚀扳机 | 步枪 Mod。 |
+| Final Mercy | 最终怜悯 | 手枪 Mod。 |
+| Sensate Shot | 感知射击 | 手枪 Mod。 |
+| Crack Shot | 精准射手 | 手枪 Mod。 |
+| Caustic Fortuity | 腐蚀瞄具 | 手枪 Mod。 |
+| Sensate Strike | 感知打击 | 近战 Mod。 |
+| Caustic Span | 腐蚀剑风 | 近战 Mod。 |
+| Detonation Injector | 爆震喷射器 | 灭骸之刃 Mod。 |
+| Essence Siphon | 精华虹吸 | 灭骸之刃 Mod。 |
+| Elemental Focus | 元素专精 | 光环 Mod。 |
+| Sentient Training | Sentient 训练 | 光环 Mod。 |
+| Sensate Barrel | 感知枪管 | 曲翼枪械 Mod。 |
+| Caustic Barillet | 腐蚀弹链 | 曲翼枪械 Mod。 |
+| Sensate Edge | 感知边缘 | 曲翼近战 Mod。 |
+| Caustic Severity | 腐蚀刃缘 | 曲翼近战 Mod。 |
+| Undying Rampage | 不朽狂暴 | Inaros 强化 Mod。 |
+| Redline Barrage | 赤限弹幕 | Gauss 强化 Mod。 |
+| Brood's Oversurge | 毒裔之涌 | Oraxia 强化 Mod。 |
+| Cold Front | 冷锋护罩 | Frost 强化 Mod。 |
+| Gastroparesis | 胃无力 | Grendel 强化 Mod。 |
+| Infernum | 炼狱 | Uriel 强化 Mod。 |
+| Rakhali's Charge | 拉卡里的冲锋 | Dagath 强化 Mod。 |
+| Blazing Glory | 炽烈荣耀 | Jade 强化 Mod。 |
+| Sonic Siphon | 音波虹吸 | Banshee 强化 Mod。 |
+| Gaseous Quake | 气体地震 | Banshee 强化 Mod。 |
+| Kinbound Hornet Strike | 胞绊 黄蜂螫刺 | 手枪 Mod。 |
+| Kinbound Gunslinger | 胞绊 神枪手 | 手枪 Mod。 |
+| Arcane Barricade | 赋能·屏障 | 赋能名称。 |
+| Secondary Targe | 次要·圆盾 | 赋能名称。 |
+| Arcane Pistoleer | 赋能·枪炮 | 赋能名称。 |
+| Arcane Rapport | 赋能·亲善 | 赋能名称。 |
+| Secondary Dauntless | 次要·英勇 | 赋能名称。 |
+| Primary Darkshot | 主要·影击 | 赋能名称。 |
+| Arcane Precision | 赋能·精确 | 赋能名称。 |
+| Arcane Excision | 赋能·切除 | 简中更新说明也写作“赋能·剔除”，物品表用“切除”。 |
+| Longbow Sharpshot | 弓箭·利矢 | 赋能名称。 |
+| Primary Overcharge | 主要·过载 | 赋能名称。 |
+| Arcane Glacier | 赋能·冰川 | 赋能名称。 |
+| Arcane Thermodynamic | 赋能·热学 | 赋能名称。 |
+| Primary Frostbite | 主要·霜冻 | 赋能名称。 |
+| Primary Deadhead | 主要·死首 | 赋能名称。 |
+| Primary Plated Round | 主要·镀金弹头 | 赋能名称。 |
+| Primary Blight | 主要·毒侵 | 赋能名称。 |
+| Melee Scourge | 近战·灾祸 | 赋能名称。 |
+| Secondary Enervate | 次要·失活 | 赋能名称。 |
+| Secondary Deadhead | 次要·死首 | 赋能名称。 |
+| Shotgun Chipflip | 霰弹·逆转 | 赋能名称。 |
+| Magus Phase | 魔导·相位 | 赋能名称。 |
+| Arcane Concentration | 赋能·专注 | 赋能名称。 |
+| Primary Compression | 主要·压缩 | 赋能名称。 |
+| Arcane Transposition | 赋能·转化 | 赋能名称。 |
+| Arcane Investment | 赋能·积蓄 | 赋能名称。 |
+
+### 外观、荣誉称号与 Captura 场景
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Laika Hound Skin | 莱卡猎犬外观 | 外观或配饰。 |
+| Fussami Arm Tassel | 富沙美手臂流苏 | 外观或配饰。 |
+| Fussami Chest Pendant | 富沙美胸饰 | 外观或配饰。 |
+| Fussami Leg Tassel | 富沙美腿流苏 | 外观或配饰。 |
+| Kullervo Prime Combined Armor | Kullervo Prime 联合护甲 | 外观或配饰。 |
+| Brysko Quarryhunter Helmet | Brysko 追猎人头盔 | 外观或配饰。 |
+| Brysko Chimera Helmet | Brysko 奇美拉头盔 | 外观或配饰。 |
+| Brysko Chimera Skin | Brysko 奇美拉外观 | 外观或配饰。 |
+| Qorvex Basilica Skin | Qorvex 圣殿外观 | 外观或配饰。 |
+| Dazannah Archgun Skin | 达扎纳曲翼枪械外观 | 外观或配饰。 |
+| Dazannah Bow Skin | 达扎纳弓外观 | 外观或配饰。 |
+| Dazannah Hammer Skin | 达扎纳战锤外观 | 外观或配饰。 |
+| Dazannah Nikana Skin | 达扎纳侍刃外观 | 外观或配饰。 |
+| Dazannah Kunai Skin | 达扎纳苦无外观 | 外观或配饰。 |
+| Dazannah Lever Rifle Skin | 达扎纳杠杆式步枪外观 | 外观或配饰。 |
+| Dazannah Staff Skin | 达扎纳长棍外观 | 外观或配饰。 |
+| Dazannah Glaive Skin | 达扎纳战刃外观 | 外观或配饰。 |
+| Banshee Threnodia Skin | Banshee 挽歌外观 | 外观或配饰。 |
+| Narin Baridegi Helmet | Narin 巴里头盔 | 外观或配饰。 |
+| Citrine Heliotropia Helmet | Citrine 向阳头盔 | 外观或配饰。 |
+| Dazannah Chamfron | 达扎纳马盔 | 外观或配饰。 |
+| Dazannah Saddle | 达扎纳马鞍 | 外观或配饰。 |
+| Dazannah Tail | 达扎纳马尾 | 外观或配饰。 |
+| Plat Flip Emote | 抛白金表情动作 | 表情、荣誉称号或收藏品。 |
+| Honoria | 荣誉称号 | 表情、荣誉称号或收藏品。 |
+| The Last 'Frame of Fornax Honoria | 熔城的最后一个战甲荣誉称号 | 表情、荣誉称号或收藏品。 |
+| Perita's Entomologist Honoria | 佩里塔昆虫学家荣誉称号 | 表情、荣誉称号或收藏品。 |
+| The Legend of the Void Honoria | 虚空传说荣誉称号 | 表情、荣誉称号或收藏品。 |
+| On Wings Of Ice Honoria | 冰之翼荣誉称号 | 表情、荣誉称号或收藏品。 |
+| Brysko Prex | Brysko Prex 卡牌 | 表情、荣誉称号或收藏品。 |
+| Narin Prex | Narin Prex 卡牌 | 表情、荣誉称号或收藏品。 |
+| Lastbloom Lounge Scene | 终绽休息室场景 | Captura 场景。 |
+| Manifold 90-BF Scene | 万生巢 90-BF 场景 | Captura 场景。 |
+| Elder Rustgarden Scene | 长者锈园场景 | Captura 场景。 |
+| New Caradosi Scene | 新卡拉多西场景 | Captura 场景。 |
+| Plantux Scene | 园区场景 | Captura 场景。 |
+| Locorda Scene | 洛科达场景 | Captura 场景。 |
+| Fornax Filtration Vault Scene | 熔城过滤宝库场景 | Captura 场景。 |
+| Fornax Incubation Vault Scene | 熔城孵化宝库场景 | Captura 场景。 |
+| Fornax Trophy Vault Scene | 熔城奖杯宝库场景 | Captura 场景。 |
+| Sanctum Novum Scene | 新圣所场景 | Captura 场景。 |
+| Thumper Graveyard Scene | 重击者墓园场景 | Captura 场景。 |
+| Wartorn Perita Scene | 战火纷飞的佩里塔场景 | Captura 场景。 |
+| Keepers of the Old Ways Scene | 远古之道守护者场景 | Captura 场景。 |
+| Oasis of Hope Scene | 希望绿洲场景 | Captura 场景。 |
+| Melica's Laboratory Scene | 梅利卡的实验室场景 | Captura 场景。 |
+
+### 波陶牌 · 对局界面
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Portau Table Decoration | 波陶牌桌装饰 | 行动基地或道场中使用。 |
+| Joker Card | 小丑牌 | 牌局语境，区别于三眼小丑。 |
+| Trade 1 Card | 交换 1 张卡 | 波陶牌换牌操作。 |
+| Trade All | 全部交换 | 波陶牌换手牌操作。 |
+
+### 更新 44–44.1 · 青春峰顶、裂罅与冰封羁绊
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Narin’s Crest | Narin 的冰冠 | 青春峰顶地点。 |
+| Cephalon Melica | 中枢梅丽卡 | 商人。简中更新说明中也写作梅利卡。 |
+| Glacial Defiance | 冰川反抗 | 六人模式早期预告名，正式版本见 The Icebind。 |
+| Trait Locking | 属性锁定 | 裂罅 Mod，口语“锁词条”。 |
+| Riven Splicing | 裂罅熔接 | 操作名，所需道具为裂罅熔接器。 |
+| Cryobell | 冰珠铃 | 任务选择与投票。 |
+| Personal Bind | 个人羁绊 | 个人限制。 |
+| Mission Bind | 任务羁绊 | 整场任务的规则。 |
+| Tactical Bind | 战术羁绊 | 影响配装和打法的条件。 |
+| Squad Side Objective | 小队支线目标 | 冰封羁绊任务内的额外目标。 |
+| Melica’s Glacial Laboratory | 梅丽卡的冰川实验室 | 区别于扎里曼的梅丽卡实验室。 |
+| Crested Frozen Key | 凝寒冰冠钥匙 | 完成任务保底获得。 |
+| Frozen Key | 冰封钥匙 | 支线目标奖励。复数 Frozen Keys 也见于任务限制。 |
+| Ice Speaker | 冰语者 | 身心和弦琴旋律。 |
+| Neote's Dance | 寒霜疾剑之舞 | 身心和弦琴旋律。 |
+| No Duplicate Warframes | 战甲不可重复 | 冰封羁绊常规限制。 |
+| Empowered Enemies | 敌人强化 | 冰封羁绊常规限制。 |
+| No Self Revive | 无法自行复活 | 冰封羁绊常规限制。 |
+| Last Gasp Penalty | 弥留之际惩罚 | 冰封羁绊常规限制。 |
+| Bleedout Shortens | 濒死时间缩短 | 冰封羁绊常规限制。 |
+| Cooldown Increase | 冷却时间增加 | 冰封羁绊常规限制。 |
+| Fatigued Companions | 疲惫同伴 | 冰封羁绊常规限制。 |
+| Stunted Shields | 孱弱护盾 | 冰封羁绊常规限制。 |
+| Lockbox | 保险箱 | 小队支线目标。 |
+| Cryothermia | 极寒热美亚 | 小队支线目标。 |
+| Indomitable Ice | 坚韧冰晶 | 小队支线目标。 |
+| Entropy Orb | 熵球 | 小队支线目标。 |
+| Signal Chain | 信号链 | 小队支线目标。 |
+
+### 冰封羁绊 · 个人、任务与战术羁绊
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Abbreviated Abilities | 缩短技能 | 个人羁绊。 |
+| Ability Overload | 技能超载 | 个人羁绊。 |
+| Ammo Deficit | 弹药亏空 | 个人羁绊。 |
+| Constricted | 能量缩减 | 个人羁绊。 |
+| Dark Antimatter | 暗反物质 | 个人羁绊。 |
+| Dropped Guard | 超宏衰减 | 个人羁绊。 |
+| Dull Blades | 钝重兵刃 | 个人羁绊。 |
+| Energy Exhaustion | 能量枯竭 | 个人羁绊。 |
+| Firewalker (Icebind) | 地板烫脚 | 个人羁绊。 |
+| Flankable | 提防侧线 | 个人羁绊。 |
+| Fractured Armor | 破损护甲 | 个人羁绊。 |
+| Framecurse Syndrome | 咒甲减益 | 个人羁绊。 |
+| Hypersensitive | 过敏受体 | 个人羁绊。 |
+| Knifestep Syndrome | 如履刀尖 | 个人羁绊。 |
+| Lethargic Shields | 嗜睡护盾 | 个人羁绊。 |
+| Performance Anxiety | 舞台焦虑 | 个人羁绊。 |
+| Permanent Injury | 永久损伤 | 个人羁绊。 |
+| Secondary Wounds | 二次伤害 | 个人羁绊。 |
+| Shocking Leaps | 跳跃电击 | 个人羁绊。 |
+| Slam Spikes | 震地尖刺 | 个人羁绊。 |
+| Static Siphon | 静电虹吸 | 个人羁绊。 |
+| Undersupplied | 补给短缺 | 个人羁绊。 |
+| Untreatable | 无法治愈 | 个人羁绊。 |
+| Entropic Overload | 熵超载 | 任务羁绊。 |
+| Stone Soldiers | 磐石士兵 | 任务羁绊。 |
+| Miasmic Militia | 瘴气民兵 | 任务羁绊。 |
+| Thin Boundary | 单薄边界 | 任务羁绊。 |
+| Inferno | 地狱烈焰 | 任务羁绊。 |
+| Antimatter Foes | 反物质敌人 | 战术羁绊。 |
+| Archaic Armor | 古董护甲 | 战术羁绊。 |
+| Bruised Shields | 残破护盾 | 战术羁绊。 |
+| Bolstered Belligerents | 强化好战 | 战术羁绊。 |
+| Clumsy Munitions | 笨拙弹药 | 战术羁绊。 |
+| Cumulonimbus | 积雨云 | 战术羁绊。 |
+| Entanglement | 牵连 | 战术羁绊。 |
+| Heavy Warfare | 重装作战 | 战术羁绊。 |
+| Jade Spirits | 翠玉之灵 | 战术羁绊。 |
+| Kela's Revenge | Kela 的复仇 | 战术羁绊。 |
+| Myopic Munitions | 短视弹药 | 战术羁绊。 |
+| Parasitic Light | 寄生灯光 | 战术羁绊。 |
+| Postmortal Surges | 死后冲击 | 战术羁绊。 |
+| Toasty Toes | 烤火腿 | 战术羁绊。 |
 
 ## 1. 游戏、版本与玩家身份
 
@@ -469,7 +854,7 @@ source_scope: Warframe 国际服
 | Survival | 生存 | 生存、S | |
 | Conjunction Survival | 联结生存 | 联结生存 | |
 | Void Armageddon | 虚空决战 | 决战 | 扎里曼任务 |
-| Void Cascade | 虚空覆涌 | 覆涌 | 扎里曼任务 |
+| Void Cascade | 虚空覆涌 | 覆涌 | 扎里曼及熔城均有该任务 |
 | Void Flood | 虚空洪流 | 洪流 | 扎里曼任务 |
 | Alchemy | 元素转换 | 炼金 | |
 | Netracells | 衰退室 | 衰退、周本 | |
@@ -1738,7 +2123,7 @@ source_scope: Warframe 国际服
 | Fireball Frenzy | 狂热火球 | 战甲 |
 | Fired Up | 过热射击 | 守护 |
 | Firestorm | 烈焰风暴 | 主要武器 |
-| Firewalker | 火焰行者 | 战甲 |
+| Firewalker | 火焰行者 | 战甲 Mod。冰封羁绊中的同名个人羁绊译“地板烫脚”。 |
 | Firewall | 防火墙 | 灭骸之刃 |
 | Fizzbang Flourish | 烟姿勃发 | K 式悬浮板 |
 | Flailing Branch | 多流抽击 | 架式 |

@@ -17,7 +17,7 @@ glossary.
   description and the cover. English is the common case; Japanese, Korean and
   others work too. A local file works too.
 - Translates against a bundled per-game EN→中文 glossary — **Apex Legends**
-  (1,235 rows), **Warframe** (3,873), **osu!** (429), **Minecraft 速通/MCSR**
+  (1,330 rows), **Warframe** (4,200), **osu!** (429), **Minecraft 速通/MCSR**
   (358), **StarCraft 星际争霸** (761), **Counter-Strike 反恐精英** (884, with
   callouts for every Active Duty map), **ARC Raiders** (1,226, through the 2.0
   update, with official map locations), **Dead by Daylight 黎明杀机** (1,730, every
