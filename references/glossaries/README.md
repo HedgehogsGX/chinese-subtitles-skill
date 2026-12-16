@@ -38,11 +38,13 @@ grep -n "tap-strafe" references/glossaries/apex.md
 that matters most; it is also the one auto-captions destroy. Add §5 for hero and
 ability names, §6 for weapons and attachments, §10 for map POI names (all 128 HUD
 locations have settled Simplified names — do not invent one), §12 for the
-misreading list. Check 赛季 30–31 新词与旧版辨义 for current callouts and the Bloodhound rework.
+misreading list.
+Check 赛季 30–31 新词与旧版辨义 for current callouts and the Bloodhound rework.
 
 **`warframe.md`** — the three index sections at the end (§30 MOD, §31 武器, §32
 灵化) are lookup tables, not reading material; grep them. For a build or farming
-video read §5 MOD/配装, §7 货币资源, §8 任务类型. For Narin and Tau, start with 更新 44–45 新词与辨义. For lore or update coverage read
+video read §5 MOD/配装, §7 货币资源, §8 任务类型. For Narin and Tau, start with
+更新 44–45 新词与辨义. For lore or update coverage read
 §13 阵营敌人, §20 Warframe: 1999. §26 国服名称混用警示 matters whenever the video
 might touch the Tencent build — 国际服 and 国服 have entirely different Warframe
 names and mixing them is the signature mistake.
@@ -50,7 +52,7 @@ names and mixing them is the signature mistake.
 **`osu.md`** — §1 modes and clients first (`standard` ≠ `stable` traps most
 translators). Then the mode the video is about: §5–6 for osu! standard patterns
 and play styles, §7–8 for mania key patterns, §9 taiko, §10 catch. §4 for mod
-abbreviations, §12 for tournament vocabulary, §14 for the misreading list. Check 赛季 30–31 新词与旧版辨义 for current callouts and the Bloodhound rework.
+abbreviations, §12 for tournament vocabulary, §14 for the misreading list.
 
 **`minecraft-mcsr.md`** — read §1 categories and timing and the warning at the
 top about how much of this the Chinese community just says in English. Then §3
@@ -73,7 +75,7 @@ which is the only one usable for callouts. For any match, POV or tutorial video
 §9 is the section that matters: one table per map, covering the seven Active Duty
 maps plus Overpass and Train. Find the map first — Short, Heaven, Window and
 Connector are different spots on different maps. §4–5 for weapons and utility,
-§6–7 for aim and tactics jargon, §12 for skins, §14 for the misreading list. Check 赛季 30–31 新词与旧版辨义 for current callouts and the Bloodhound rework.
+§6–7 for aim and tactics jargon, §12 for skins, §14 for the misreading list.
 `headshot` is 爆头, never the 国服 精准打击.
 
 **`arc-raiders.md`** — every 字幕首选 comes from the game's own Simplified Chinese
@@ -98,7 +100,7 @@ ended (Decisive Strike → Will to Live, 果断反击 → 求生意志), so pick
 video's date. Then §6 for killers (official title, real name, power, and the
 community nickname), §8 for perks (alphabetical, grep them), §9 for power
 mechanics, §3–4 for match mechanics and status effects, §13 for slang
-(屠夫, 人类, 修机, 遛屠夫, 守尸, 打针对, 三连), §14 for the misreading list. Check 赛季 30–31 新词与旧版辨义 for current callouts and the Bloodhound rework.
+(屠夫, 人类, 修机, 遛屠夫, 守尸, 打针对, 三连), §14 for the misreading list.
 
 ## When the video has no glossary here
 
