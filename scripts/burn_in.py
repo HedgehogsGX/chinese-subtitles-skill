@@ -14,8 +14,12 @@ source bitrate, because CRF faithfully preserves the compression artefacts
 already baked in. That is normal, not a mistake.
 
 If you only changed a few captions, do NOT rerun this - use splice.py instead.
+
+When the encode succeeds, --crf and --preset are added to the build.json that
+build_overlay.py left beside the concat list. splice.py has to encode its window
+with the same ones, and reads them from there.
 """
-import argparse, os, subprocess, sys
+import argparse, json, os, subprocess, sys
 
 # conda's ffmpeg 4.3.2 renices itself to 19 under x264 - see references/pipeline.md
 FFMPEG = "/opt/homebrew/bin/ffmpeg" if os.path.exists("/opt/homebrew/bin/ffmpeg") else "ffmpeg"
@@ -49,7 +53,14 @@ def main():
            "-pix_fmt", "yuv420p", "-c:a", "copy",
            "-movflags", "+faststart", a.out, "-y"]
     print(" ".join(cmd), "\n")
-    sys.exit(subprocess.run(cmd).returncode)
+    rc = subprocess.run(cmd).returncode
+    build = os.path.join(os.path.dirname(os.path.abspath(a.concat)), "build.json")
+    if rc == 0 and os.path.exists(build):
+        d = json.load(open(build, encoding="utf-8"))
+        d["encode"] = {"crf": a.crf, "preset": a.preset, "out": os.path.realpath(a.out)}
+        with open(build, "w", encoding="utf-8") as f:
+            json.dump(d, f, ensure_ascii=False, indent=1)
+    sys.exit(rc)
 
 
 if __name__ == "__main__":

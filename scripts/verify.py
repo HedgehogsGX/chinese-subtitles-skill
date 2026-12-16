@@ -176,7 +176,8 @@ def main():
         tmp = tempfile.mkdtemp(prefix="strip_")
         try:
             subprocess.run([a.ffmpeg, "-hide_banner", "-loglevel", "error", "-i", a.video,
-                            "-vf", "fps=1,crop=1320:100:300:880,scale=330:-1,format=gray",
+                            # the band both caption lines sit in at the default --bottom
+                            "-vf", "fps=1,crop=1320:130:300:850,scale=330:-1,format=gray",
                             os.path.join(tmp, "s_%05d.png"), "-y"], check=True)
             fs = sorted(glob.glob(os.path.join(tmp, "s_*.png")))
             means = np.array([np.asarray(Image.open(f)).mean() for f in fs])

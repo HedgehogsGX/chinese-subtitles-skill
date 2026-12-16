@@ -42,6 +42,99 @@ python scripts/verify.py source.mp4 --worst-strip
 In the reference video the hardest moment was mean luma 217/255 in the caption
 band. That is the frame to test against.
 
+## The original line under the Chinese one
+
+Every caption is a pair: the Chinese line, and under it what was said, in the
+language it was said in. The pieces that make that work, and the ways each one
+goes wrong:
+
+**Layout.** `render.py` stacks the two lines and puts the pair's bottom edge at
+`--bottom`. The original line's box is 48px tall at 32px, pulled up 6px
+(`ORIG_GAP`) because the font's line box is 1.45 times its size and the two lines
+drift apart without it. So the Chinese line sits 42px higher than it does in a
+Chinese-only video, and the pair's ink runs from about y 866 to 975 at the
+default. `--bottom` keeps meaning "nothing is drawn below this", which is what
+the HUD clearance was measured for; the cost is that the band is taller, so a
+frame that was clear for one line needs looking at again for two.
+
+**Stroke.** The Chinese keeps its 5px stroke. The original gets 3px: 5px on 32px
+type closes up the counters of `e` and `a`. Both sit on the same blurred shadow.
+Checked on a synthetic frame at mean luma 217, the worst case above, and on
+blocky high-contrast noise.
+
+**One decision per SRT, not per cue.** `build_overlay.py` looks at the whole SRT
+once: if any cue has a second line, every cue is laid out as a pair, and a cue
+missing its original still leaves the row empty so its Chinese does not drop
+42px for one caption. It looks at the whole file even when building a splice
+window, because a window can easily hold only cues of one kind. An SRT with no
+second lines anywhere goes through the old code path and comes out
+pixel-identical to what it produced before the original line existed, which is
+what lets older videos still be spliced.
+
+**Cutting the original where the Chinese is cut.** When a caption is too wide,
+`build_srt.py` picks the cut in the Chinese exactly as before, then has to cut
+the original to match with no word alignment to go on. It counts clause breaks:
+if the Chinese has as many (`，；：？！` …) as the original (`, ; : . ! ?`
+followed by a space, or `、。` and the other full-width marks), the Nth lines up
+with the Nth, and in practice it does, because a translator keeps clause order
+far more often than word order. When the counts differ it cuts the same
+proportion of the way through, preferring a clause break within 18% of that
+point, then — in English — the start of an "and / but / which / because …" clause
+within 15%, then any word gap. A script written without spaces, Japanese above
+all, has no word gaps, so the last resort there is between two characters, never
+before a small kana, a long-vowel mark or closing punctuation. Both last resorts
+give results like `…all of the momentum you built` / `up which means…` or
+`…想像もしていな` / `かったし…`, which is why every cue cut by proportion is listed
+after the report. The fix is not a cleverer heuristic. It is cutting that segment
+by hand in the segments JSON, where the person who translated it knows which
+words go with which.
+
+**The original must be written, not copied.** It comes from the segment's `orig`
+(`en` in segment files from before), which used to be read only by the merge
+logic and could stay as raw ASR. On screen, "pedo strafe" for `Pito strafe` is
+now a visible error rather than a private one, and an unpunctuated transcript
+gives the cutter no clause breaks to match.
+
+**A line that still does not fit.** If neither language offers a place to cut,
+the caption stays whole and is counted in `over_maxw` or `orig_over_maxw`. The
+renderer will not let it run off the frame: a line wider than 1760px is drawn in
+a smaller size until it fits. That is a guard against clipping, not a layout —
+fix the segment.
+
+**Which scripts the font can draw.** The bundled Noto Sans SC Bold has Latin
+with most accented letters, Vietnamese, Cyrillic, Greek, kana and the Han
+characters Japanese uses (in their Chinese shapes). It has no Hangul, no Thai,
+no Arabic, and is missing a few Latin Extended letters such as ł and ž. A
+missing glyph burns in as an empty box, so `build_srt.py` draws every distinct
+character once, compares it with U+FFFF — which no font has — and reports the
+ones that came out as the same box under `no_glyph`. `--orig-font` and
+`--orig-font-index` give the original line a font of its own; both
+`build_srt.py` (which measures with it) and `build_overlay.py` (which draws with
+it) need them, and `build.json` carries them to `splice.py`. Checked with Apple
+SD Gothic Neo Bold for Korean. Scripts that need shaping or right-to-left
+layout — Arabic, Hebrew, Thai, Devanagari — need PIL built with libraqm; the
+PIL this was built with has none, so those have not been tried.
+
+## Checking for Traditional characters
+
+`check_simplified.py` ships no dictionary. A character counts as Traditional if
+Big5 can encode it and GB2312 cannot: Big5 is the Traditional character set,
+GB2312 the Simplified one, and a character both scripts write the same way is in
+both. 這 個 們 時 會 說 are all caught that way; ordinary Simplified text passes,
+including slang characters outside GB2312 such as 怼 and 啰, because Big5 lacks
+those too.
+
+Two limits. A character that is right in one Simplified word and a leak in
+another — 著 (著名 against 看著), 乾 (乾坤 against 乾净), 藉, 於 — is in GB2312
+and passes; only a phrase dictionary would catch it. And a handful of characters
+that Simplified text does use are in Big5 but not GB2312: 囧 and 屌 are
+allowed by name, while 瞭 is left to be reported, since 瞭解 for 了解 is far
+likelier than 瞭望.
+
+In an SRT only the first text line of each cue is read. The line under it is the
+video's own language, and a Japanese or Traditional-Chinese original would
+otherwise fail on every cue.
+
 ## Line length is measured in pixels, not characters
 
 Fonts differ enormously in width for the same text. 得意黑 is condensed; 思源黑体
@@ -276,18 +369,44 @@ fell below 43 dB at offset 0, and dropped to 22 dB one frame either way.
 The pieces must still share resolution, pixel format and frame rate; the middle
 is encoded from the source at the current file's own rate.
 
-**The window needs the full build's placement flags.** `splice.py` rebuilds the
-overlay for its window by calling `build_overlay.py`, and every flag it does not
-pass falls back to `build_overlay.py`'s default. A StarCraft video built with
+**The window is drawn from `build.json`.** `splice.py` rebuilds the overlay for
+its window by calling `build_overlay.py`, and anything it does not pass falls
+back to `build_overlay.py`'s default. A StarCraft video built with
 `--bottom 940`, just above the observer's player-stats bar, came back from a
-splice with that window's captions at the default 975, on top of the scoreboard.
-`splice.py` now takes `--bottom`, `--size`, `--chapter-bottom` and
-`--chapter-size` and forwards them, as it already did `--variation`, `--chapters`
-and `--avoid`; give it every one the full build had. (The old workaround, an
+splice with that window's captions at the default 975, on top of the scoreboard,
+because `--bottom` had to be retyped at every splice and one time it was not.
+
+So the full build now writes what it was given. `build_overlay.py` leaves
+`build.json` beside `concat.txt` — font, variation, sizes, the original line's
+font, `--bottom`, `--chapter-bottom`, the chapters and avoid files as absolute
+paths, and whether the SRT was bilingual — and `burn_in.py` adds `--crf`,
+`--preset` and the output path once the encode has succeeded. `splice.py` looks
+for a `build.json` in the folder of the source, the SRT and the current file and
+in the folders directly inside those, which finds `ov/build.json` wherever the
+work folder is. With more than one candidate it takes the one whose recorded
+output is the file being spliced; if the file has been renamed since, the only
+one that was ever encoded from; and otherwise it stops and asks for `--build`.
+It prints every setting it took. A flag on the command line still wins.
+
+Three things follow from that:
+
+- Chapters and avoid ranges are stored as paths, not contents, so editing
+  `chapters.json` and splicing over the card picks up the edit. Moving or
+  deleting those files breaks the splice, and it says which one is missing.
+- A window build (`--start`/`--end`) never writes `build.json`, so a splice
+  cannot overwrite the record of the full build.
+- With `bilingual` on record, a splice whose SRT is the other kind is refused
+  rather than drawn.
+
+A video built before this has no `build.json`; `splice.py` says so and uses the
+flags it is given, exactly as it used to. (The old workaround for `--bottom`, an
 `avoid.json` entry spanning the whole video such as
-`[{"from": 0, "to": 100000, "bottom": 940}]`, still works.) Changes made to the
-overlay PNGs by hand after `build_overlay.py` — moving outro captions sideways,
-say — are not replayed by a splice at all.
+`[{"from": 0, "to": 100000, "bottom": 940}]`, still works there.) Changes made
+to the overlay PNGs by hand after `build_overlay.py` — moving outro captions
+sideways, say — are not replayed by a splice at all.
+
+`--duration` on `splice.py` never did anything: a window build takes its length
+from `--end`. It is still accepted so that old command lines run.
 
 Verify after every splice, against the file you spliced:
 
@@ -376,12 +495,27 @@ into the final MP4 untouched, and AAC is what every player and upload site
 accepts there. (`splice.py` used to re-encode a window of the audio to AAC and
 join it to Opus head and tail, which failed; it no longer touches the audio.)
 
-**Which caption track.** A creator-uploaded `en` track beats ASR. Among ASR
-tracks, `en-orig` is recognition of the actual audio; a bare `en` without
-`en-orig` is usually machine-translated from another spoken language.
-`--sub-langs "en.*"` grabs `en`, `en-orig` and any regional tracks at once and
+**Which language, and which caption track.** The track wanted is the one in the
+language spoken, because that line goes on screen. YouTube marks its recognition
+of the actual audio with an `-orig` key (`en-orig`, `ja-orig`); every other
+automatic track, a bare `en` included, is machine-translated from that one. So
+the `-orig` key names the language, the metadata's `language` field is the
+fallback, and with neither `fetch.py` assumes English and prints `ASSUMED`.
+`--lang` overrides. Within that language a creator-uploaded track beats ASR, and
+a bare ASR track with no `-orig` beside it is taken last, with a warning.
+Until November 2026 `fetch.py` only ever looked for `en`: on a Japanese video
+it took the creator's English translation, or YouTube's machine translation,
+without saying so. `--sub-langs "en.*"` grabs every regional track at once and
 leaves you to work out which is real; `fetch.py` picks one from the metadata
-first and requests only that.
+first and requests only that. The file is saved as `source.<lang>.vtt` with the
+region dropped, so `en-orig` and `en-US` both land in `source.en.vtt`.
+
+**Where things go.** With no `--outdir`, `fetch.py` works in `_work/<video id>/`
+under the current directory, so run it from the user's folder, not from the
+skill's. The `deliver as:` line is the folder and file name for the four
+deliverables: the title as uploaded, with `/` replaced because no file name can
+hold it, and the files' copy stripped of trailing full stops so that a title
+ending in one does not produce `..mp4`.
 
 **Playlist links.** A watch URL carrying `&list=` downloads the whole playlist
 unless `--no-playlist` is set. `fetch.py` sets it.
