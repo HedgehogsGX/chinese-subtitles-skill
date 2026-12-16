@@ -9,14 +9,14 @@ tags:
   - translation
   - subtitles
 created: 2026-07-27
-updated: 2026-07-28
+updated: 2026-12-17
 language: zh-CN
 source_scope: Warframe 国际服
 ---
 # Warframe 游戏术语中英字幕词典
 
 > [!abstract] 用途
-> 本词典面向 **Warframe 英语视频的简体中文字幕制作**。内容以国际服简体中文官方译名为基准，并记录中国大陆玩家社区常用的简称、黑话、旧称和梗。截至 **2026-07-27（更新 43 时期）**。
+> 本词典面向 **Warframe 英语视频的简体中文字幕制作**。内容以国际服简体中文官方译名为基准，并记录中国大陆玩家社区常用的简称、黑话、旧称和梗。基础条目按更新 43 整理，2026-12-17 补充更新 44–45 重点新词。
 
 > [!warning] 国际服与国服必须分开
 > 国际服简体中文通常保留战甲英文名，例如 `Excalibur`、`Wukong`。腾讯运营的中国大陆版本（俗称“国服／马服”）有另一套本地化，例如“圣剑游侠”。除非原视频明确谈论国服，本词典的“字幕首选”一律采用 **国际服简体中文**，不把两套名称混写。
@@ -42,6 +42,42 @@ source_scope: Warframe 国际服
    - `CC` 既可能是群体控制（Crowd Control），也可能是暴击几率（Critical Chance）。
    - `S` 既可能是生存任务，也可能是 Sentient 阵营。
    - “天使”既可能指虚空天使，也可能被玩家用来称呼 Jade。
+
+## 更新 44–45 新词与辨义
+
+国际服官网英简对照：[Iceblade of Narin](https://www.warframe.com/en/iceblade-of-narin) · [《Narin 的冰刃》](https://www.warframe.com/zh-hans/iceblade-of-narin) · [Tau 英文](https://www.warframe.com/en/tau) · [Tau 简中](https://www.warframe.com/zh-hans/tau)。
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Iceblade of Narin | Narin 的冰刃 | 更新 44 标题。 |
+| Neote | 寒霜疾剑 | Narin 技能。 |
+| Naraemagi | 冰翎御盾 | Narin 技能。 |
+| Hakchum | 鹤影舞坠 | Narin 技能。 |
+| Nurinarim | 降灵旋刃 | Narin 技能。 |
+| Sangodae | 霜花 | Narin 被动。 |
+| Yuvan Peak | 青春峰顶 | 更新 44 地点。 |
+| The Icebind | 冰封羁绊 | 更新 44.1 的六人任务。 |
+| Melica’s Lab | 梅丽卡的实验室 | 更新 44 地点。 |
+| Entropic Eximus | 熵之卓越者 | 敌人类型。 |
+| Atragraph Mods | 墨染 Mod | Mod 类别。 |
+| Road to Tau | 通往 Tau 星系之路 | 活动名。 |
+| Fornax | 熔城 | Tau 地点。 |
+| Perita | 佩里塔 | 地名。任务名 The Perita Rebellion 译“佩里塔叛乱”。 |
+| Racket | 黑产 | 熔城赏金模式。 |
+| Mayhem | 作乱 | 熔城赏金模式。 |
+| The Fornax Informer | 熔城线报 | 调查案件时用。 |
+| Lastbloom Lounge | 终绽休息室 | 熔城地点。 |
+| Portau | 波陶牌 | 牌局语境，区别于星系名 Tau。 |
+| Convoy Defense | 车队防御 | 佩里塔任务。 |
+| Deadman’s Hand | 死亡之牌 | Brysko 技能。 |
+| Takedown | 围剿 | 仅限 Brysko 技能名。 |
+| Blood Gambit | 血腥赌局 | Brysko 技能。 |
+| Corecracker | 破核 | Brysko 技能。 |
+| Vondar | 万噩 | 更新 45 装备。 |
+| Dabormu | 达博姆 | 更新 45 装备。 |
+| Rend | 撕裂 | 更新 45 伤害类型，区别于 Slash（切割）。 |
+| Marrow | 穿骨 | 更新 45 伤害类型，区别于 Puncture（穿刺）。 |
+| Bind | 拘束 | 更新 45 伤害类型，按键设置中仍译“绑定”。 |
 
 ## 1. 游戏、版本与玩家身份
 
@@ -543,7 +579,7 @@ source_scope: Warframe 国际服
 ## 10. 战甲全表：官方名与中文社区称呼
 
 > [!note] 命名规则
-> 国际服简体中文的战甲专名通常保留英文。Prime 版本写作 `战甲名 Prime`；社区常把 Prime 缩写为 `P`，例如 `Wukong Prime` → “猴子 P”。下表收录当前已发布基础战甲，并把 2026 年已公布但尚未正式发布的战甲另行标注。
+> 国际服简体中文的战甲专名通常保留英文。Prime 版本写作 `战甲名 Prime`；社区常把 Prime 缩写为 `P`，例如 `Wukong Prime` → “猴子 P”。下表收录基础战甲。
 
 | 官方名            | 字幕首选           | 中文社区常见称呼              | 使用提示                           |
 | -------------- | -------------- | --------------------- | ------------------------------ |
@@ -612,8 +648,8 @@ source_scope: Warframe 国际服
 | Xaku           | Xaku           | 骨甲、骷髅甲、虚空甲            |                                |
 | Yareli         | Yareli         | 水妹、鸭梨                 | “鸭梨”为音译梗                       |
 | Zephyr         | Zephyr         | 鸟姐、鸟甲                 |                                |
-| Narin          | Narin          | Narin                 | **已公布、尚未正式发布**；没有稳定黑话          |
-| Brysko         | Brysko         | Brysko                | **已公布、尚未正式发布**；没有稳定黑话          |
+| Narin          | Narin          | Narin                 | 更新 44《Narin 的冰刃》登场          |
+| Brysko         | Brysko         | Brysko                | 更新 45《Tau》登场          |
 
 ### 10.1 战甲技能官方译名速查
 

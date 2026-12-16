@@ -10,15 +10,15 @@ tags:
   - subtitles
   - movement
 created: 2026-07-23
-updated: 2026-09-24
+updated: 2026-12-17
 language: zh-CN
-source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
+source_scope: Apex Legends 国际版本，补充至赛季 31（破译天机）
 ---
 
 # Apex Legends 游戏术语中英字幕词典
 
 > [!abstract] 用途
-> 本词典面向 **Apex Legends 英语视频的简体中文字幕制作**。正文优先采用游戏简体中文、EA 官方中文和稳定的中国大陆玩家用语；身法、战术与竞技黑话另列社区说法。截至 **2026-07-30（赛季 29「超频风暴」）**。
+> 本词典面向 **Apex Legends 英语视频的简体中文字幕制作**。正文优先采用游戏简体中文、EA 官方中文和稳定的中国大陆玩家用语；身法、战术与竞技黑话另列社区说法。基础条目按赛季 29 整理，2026-12-17 补充赛季 30–31 重点新词。
 
 > [!warning] 官方译名、社区说法与字幕补译
 > “字幕首选”优先使用国际版游戏简中。EA 只公开繁中而未公开简中时，转写为简体并保留官方用词；没有公开官方中文的 HUD 小地点会给出 **字幕建议译名**，并在说明栏明确标注“非官方”。人名、战队名和玩家名原则上保留原拼写。
@@ -33,6 +33,26 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 6. `shield` 是护盾，`armor` 是护甲，`health` 是生命值；玩家口语“大电、小电、大药、小药”只适合直播与队内语音。
 7. 表内“社区说法”用于直播、弹幕和玩家对话；教程、新闻、采访和机制说明优先用“字幕首选”。
 8. 版本会改变英雄职业、技能、地图、辅助手段和数值。涉及具体伤害、冷却或当前轮替时，应再次核对当期改版资讯。
+
+## 赛季 30–31 新词与旧版辨义
+
+依据 EA [Marked 英文](https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes)、[繁中](https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/marked-patch-notes)、[Cipher 英文](https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes)、[繁中](https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/cipher-patch-notes)。名称由官方繁中转简体。口语示例为字幕建议。
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Marked | 诸神烙印 | S30 赛季名。I'm marked 指“我被标记了”。 |
+| Allfather's Cloak | 众神之父的斗篷 | S30 起寻血猎犬的新绝招。口语可说“狗大隐身”。 |
+| Corrupted Attachments | 变异配件 | 有增益也有负面效果的配件。 |
+| Overflowing Magazine | 泛滥弹匣 | 变异弹匣。 |
+| Headseeker Barrel | 寻头枪管 | 变异枪管。 |
+| Tactical Laser | 战术激光 | 官方繁中“战术雷射”，此处按大陆用语调整。 |
+| Agile Standard Stock | 敏捷标准枪托 | 变异标准枪托。 |
+| Rapid Sniper Stock | 快速狙击枪托 | 变异狙击枪托。 |
+| Cipher | 破译天机 | S31 赛季名，区别于英雄 Crypto。 |
+| Akimbo Wingman | 双持小帮手 | 沿用 EA 名称。与下文“辅助手枪”指同一种游戏物品。 |
+| Stronghold | 据点 | S31 空投的可占领建筑。Cap the stronghold 可译“占下据点”。 |
+| Legend Bans | 英雄封锁 | 排位语境常说“禁英雄”。 |
+| Wide Matches | 宽范围配对 | 排位计分语境，口语可说“段位跨度大的对局”。 |
 
 ## 1. 游戏、版本与模式
 
@@ -476,7 +496,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 |---|---|---|---|
 | Tracker | 追踪器 | 脚印、狗被动 | 寻血猎犬被动。 |
 | Eye of the Allfather | 上帝之眼 | 狗 Q、扫描 | 寻血猎犬战术。 |
-| Beast of the Hunt | 狩猎野兽 | 狗大、红眼 | 寻血猎犬绝招。 |
+| Beast of the Hunt | 狩猎野兽 | 狗大、红眼 | 赛季 29 及以前的寻血猎犬绝招。赛季 30 起见 Allfather’s Cloak。 |
 | Gun Shield | 枪盾 | 手盾 | 直布罗陀被动。 |
 | Dome of Protection | 防护穹顶 | 泡泡、罩子 | 直布罗陀战术。 |
 | Defensive Bombardment | 防御性轰炸 | 轰炸、胖子大 | 直布罗陀绝招。 |
@@ -1451,7 +1471,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 
 ## 待维护项
 
-- 赛季 30 预计包含英雄重做，赛季 32 预计包含新英雄与职业系统调整；届时需复核英雄职业和技能名。
+- 翻译旧录像时，按录像所属赛季核对英雄技能，尤其是寻血猎犬的绝招。
 - 锁定辅助手段、照护舱轮替、黄金武器、地图轮替和排位规则每个分赛都可能变化。
 - 身法技术持续出现新组合；新增玩家命名的 strafe 时，应先确认它是否是独立机制，而不是既有 lurch 组合的新名字。
 - 若能直接取得国际版游戏简中语言文件，应以语言文件覆盖本文中标注“官方繁中转简体”或“字幕建议译名”的条目。
