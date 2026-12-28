@@ -10,15 +10,15 @@ tags:
   - subtitles
   - movement
 created: 2026-07-23
-updated: 2026-09-24
+updated: 2026-12-17
 language: zh-CN
-source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
+source_scope: Apex Legends 国际版本，补充至赛季 31（破译天机）
 ---
 
 # Apex Legends 游戏术语中英字幕词典
 
 > [!abstract] 用途
-> 本词典面向 **Apex Legends 英语视频的简体中文字幕制作**。正文优先采用游戏简体中文、EA 官方中文和稳定的中国大陆玩家用语；身法、战术与竞技黑话另列社区说法。截至 **2026-07-30（赛季 29「超频风暴」）**。
+> 本词典面向 **Apex Legends 英语视频的简体中文字幕制作**。正文优先采用游戏简体中文、EA 官方中文和稳定的中国大陆玩家用语；身法、战术与竞技黑话另列社区说法。基础条目按赛季 29 整理，2026-12-17 补充赛季 30–31 重点新词。
 
 > [!warning] 官方译名、社区说法与字幕补译
 > “字幕首选”优先使用国际版游戏简中。EA 只公开繁中而未公开简中时，转写为简体并保留官方用词；没有公开官方中文的 HUD 小地点会给出 **字幕建议译名**，并在说明栏明确标注“非官方”。人名、战队名和玩家名原则上保留原拼写。
@@ -33,6 +33,159 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 6. `shield` 是护盾，`armor` 是护甲，`health` 是生命值；玩家口语“大电、小电、大药、小药”只适合直播与队内语音。
 7. 表内“社区说法”用于直播、弹幕和玩家对话；教程、新闻、采访和机制说明优先用“字幕首选”。
 8. 版本会改变英雄职业、技能、地图、辅助手段和数值。涉及具体伤害、冷却或当前轮替时，应再次核对当期改版资讯。
+
+## 赛季 30–31 新词与旧版辨义
+
+依据 EA [Marked 英文](https://www.ea.com/games/apex-legends/apex-legends/news/marked-patch-notes)、[繁中](https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/marked-patch-notes)、[Cipher 英文](https://www.ea.com/games/apex-legends/apex-legends/news/cipher-patch-notes)、[繁中](https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/cipher-patch-notes)。名称由官方繁中转简体。口语示例为字幕建议。
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Marked | 诸神烙印 | S30 赛季名。I'm marked 指“我被标记了”。 |
+| Allfather's Cloak | 众神之父的斗篷 | S30 起寻血猎犬的新绝招。口语可说“狗大隐身”。 |
+| Corrupted Attachments | 变异配件 | 有增益也有负面效果的配件。 |
+| Overflowing Magazine | 泛滥弹匣 | 变异弹匣。 |
+| Headseeker Barrel | 寻头枪管 | 变异枪管。 |
+| Tactical Laser | 战术激光 | 官方繁中“战术雷射”，此处按大陆用语调整。 |
+| Agile Standard Stock | 敏捷标准枪托 | 变异标准枪托。 |
+| Rapid Sniper Stock | 快速狙击枪托 | 变异狙击枪托。 |
+| Cipher | 破译天机 | S31 赛季名，区别于英雄 Crypto。 |
+| Akimbo Wingman | 双持小帮手 | 沿用 EA 名称。与下文“辅助手枪”指同一种游戏物品。 |
+| Stronghold | 据点 | S31 空投的可占领建筑。Cap the stronghold 可译“占下据点”。 |
+| Legend Bans | 英雄封锁 | 排位语境常说“禁英雄”。 |
+| Wide Matches | 宽范围配对 | 排位计分语境，口语可说“段位跨度大的对局”。 |
+
+另参照 EA 赛季 30 季中改版 [英文](https://www.ea.com/games/apex-legends/apex-legends/news/marked-midseason-patch-notes) 与 [繁中](https://www.ea.com/zh-hant/games/apex-legends/apex-legends/news/marked-midseason-patch-notes)。下列升级按改版时的英雄归类。机制描述、简称与报点采用字幕建议用语，旧地图名称保留给历史录像。
+
+
+### 世界边缘、限时活动与模式
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| East Village | 东部村庄 | 世界边缘报点。 |
+| The Dam | 水坝 | 世界边缘，原气候仪（Climatizer）。 |
+| Tree Settlement | 树木聚落 | 世界边缘，替代神木（The Tree）。 |
+| War Camp | 战争营地 | 世界边缘，替代侦察营（Survey Camp）。 |
+| E-District Night | 电流区夜间 | 口语可说“夜版电流区”。 |
+| Ascended Hunt | 英灵猎宴 | 活动名，曾试行外卡选择界面。 |
+| District Wildcard | 区域外卡 | 电流区的外卡模式。 |
+| Broken Moon Wildcard | 残月外卡 | 地图与模式组合。 |
+| Olympus Wildcard | 奥林匹斯外卡 | 地图与模式组合。 |
+| Kings Canyon Wildcard | 诸王峡谷外卡 | 地图与模式组合。 |
+| Purrfect Pals | 喵星人好伙伴 | 赛季 30 猫咪吊饰。公告小标题为“完美伙伴”。 |
+
+### 赛季 30 · 跳伞、战利品与界面
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Volunteer Jumpmaster | 志愿跳伞队长 | 选人界面可说“我来带跳”。 |
+| Upgrade Panel | 升级面板 | 军火库界面。 |
+| Bin Reset | 补给箱重置 | 口语“刷箱”，区别于队伍重整。 |
+| Mythic Bin | 神话箱 | 赛季 30 移除，旧录像仍会提到。 |
+| Gold Bin | 黄金箱 | 赛季 30 移除。 |
+| Gold Weapon Rotation | 黄金武器轮替 | 赛季 30 取消固定轮替。 |
+| Weapon Loot Card | 武器战利品卡 | 拾取物品时的武器信息卡。 |
+| Attachment Loot Card | 配件战利品卡 | 拾取物品时的配件信息卡。 |
+| Interact Prompt Style | 互动提示样式 | 界面选项。 |
+| Compact | 精简 | 仅指互动提示样式。 |
+| Energy Weapon Stockpile | 能量武器弹药库存 | 口语“剩余备弹”，区别于当前弹匣。 |
+| Ammo Regeneration | 弹药自动补充 | 能量弹药语境。“回弹”易与后坐力混淆。 |
+| Hemlok Burst AR | 赫姆洛克连发突击步枪 | 亦称汗洛，赛季 31 恢复此名。旧版击破型号见 Hemlok Breach AR。 |
+
+### 寻血猎犬 · 重做与扫描
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| White Raven | 白渡鸦 | 寻血猎犬被动，口语“白鸟”。 |
+| Black Raven | 黑渡鸦 | 与白渡鸦分开。 |
+| Full Body Scan | 全身扫描 | 显示完整身形。 |
+| Diamond Scan | 菱形标记扫描 | 旧版标记形状，字幕建议译名。 |
+| Snapshot Scan | 快照扫描 | 间歇刷新位置，区别于持续显示轮廓。 |
+| Sonar Snapshot | 声纳快照 | 季中改版描述扫描残影。 |
+| Cloaking Area | 隐身区域 | 指绝招范围。口语“隐身圈”。 |
+| Threat Vision | 威胁视野 | 寻血猎犬绝招效果。 |
+| Hidden Sight | 隐匿视野 | 二级升级。 |
+| Bird’s Eye | 鹰眼 | 二级升级，白渡鸦分头追踪。 |
+| True Predator | 正宗猎杀者 | 三级升级。 |
+| Taste of Blood | 鲜血的滋味 | 赛季 30 移除的旧升级。 |
+| Raven’s Flight | 渡鸦飞行 | 赛季 30 并入基础技能。 |
+
+### 赛季 30 · 其他英雄升级
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Brand New Bag | 全新背包 | 罗芭。 |
+| Combat Reserve | 战斗储备 | 兰伯特。 |
+| Afterburners | 助燃器 | 瓦尔基里旧升级。 |
+| Eye in the Sky | 空中之眼 | 瓦尔基里升级。密客语境另查无人机技能。 |
+| Supersonic | 超音速 | 瓦尔基里。 |
+| Automata | 自动化 | 艾克塞尔旧升级，后由 Long Haul 取代。 |
+| Sliding Shooter | 滑行射手 | 艾克塞尔二级升级。 |
+| Long Haul | 长效滑行 | 艾克塞尔二级升级。 |
+| Jump Gate | 跳跃穿越门 | 艾克塞尔三级升级。 |
+| Super Slider | 滑行大师 | 艾克塞尔三级升级。 |
+| Slide Boost | 滑行加速 | 艾克塞尔身法语境。 |
+| Home Base | 主场基地 | 希尔，公告另写“主基地”。 |
+| Energizing Focus | 充能专注 | 希尔。 |
+
+### 赛季 30 季中 · 导管、暴雷与催化姬
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| BattPack | 电池包 | 导管与命脉都曾有此升级。 |
+| Bigger Jam | 干扰加大 | 导管旧升级。 |
+| Concurrency | 并行施放 | 导管二级升级。 |
+| Jammed Up | 全面干扰 | 导管二级升级。 |
+| Knuckle Jumper | 集束拳跃者 | 暴雷旧升级。 |
+| Wreckless | 毫发无伤 | 暴雷旧升级，保留原文拼写。 |
+| Reignition | 再次引燃 | 暴雷二级升级。 |
+| Pyro Techniques | 烈火技术 | 暴雷二级升级。 |
+| Big Bang | 大爆炸 | 暴雷三级升级。 |
+| Sticky Bomb | 黏性炸弹 | 暴雷三级升级。 |
+| Sole Piercer | 足底穿刺者 | 催化姬旧升级。 |
+| Hidden Spikes | 隐藏钉刺 | 催化姬三级升级。 |
+| Ferro-Door | 含铁门 | 催化姬二级升级。 |
+| Resilient Veil | 弹性面罩 | 催化姬二级升级。 |
+| Ferro-Frenzy | 铁狂乱 | 催化姬三级升级。 |
+
+### 赛季 31 · 密客、命脉与亡灵
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Ally.MoveTo() | 向队友移动 | 密客升级，界面代码名可照录。 |
+| Got Eyes On You | 万众瞩目 | 密客二级升级。 |
+| Hackathon | 黑客松 | 密客旧升级。 |
+| Charged Up | 充能完毕 | 密客三级升级。 |
+| Drone Battery | 无人机电量 | 区别于给护盾充能的大电。 |
+| Drone Mode | 无人机操控模式 | 密客视角。 |
+| Auto-Deploy | 自动部署 | 密客无人机语境。 |
+| Enhanced Radio | 增强型电台 | 命脉二级升级。 |
+| Improved Flight | 飞行优化 | 命脉滑翔升级。 |
+| Revive Shield | 急救护盾 | 命脉三级升级，公告称“急救防护罩”。 |
+| Ultimate Cooldown | 绝招冷却 | 升级名，口语“大招 CD”。 |
+| Tactical Cooldown | 战术冷却 | 升级名，口语“Q 的 CD”。 |
+| Agile Assassin | 灵敏刺客 | 亡灵旧升级。 |
+| Ever Lasting | 永垂不朽 | 亡灵二级升级。 |
+| No Escape | 无处可逃 | 亡灵三级升级。 |
+
+### 赛季 31 · 据点与排位
+
+| English | 字幕首选 | 语境与辨义 |
+|---|---|---|
+| Dynamic Cover | 动态掩体 | 据点落地时展开。 |
+| Hardlight Frame | 硬光框架 | 据点周围的结构。 |
+| Capture Zone | 占领区 | 报点可说“点里”。 |
+| Capture Progress | 占领进度 | 据点全局共享进度。 |
+| Contested | 争夺中 | 据点状态。落地语境可译“有人抢点”。 |
+| Capturing Squad | 占领小队 | 指完成占领的一队。 |
+| Ban Request | 封锁请求 | 排位选人，口语“投票禁用”。 |
+| Legend Banning | 英雄封锁 | 动词短语，口语“禁英雄”。 |
+| Challenger Match | 挑战者比赛 | 小队段位明显低于大厅，口语“挑战局”。 |
+| Goliath Match | 巨无霸比赛 | 小队段位明显高于大厅，口语“巨无霸局”。 |
+| Squad Tier | 小队阶级 | 口语“小队段位”。 |
+| Lobby Tier | 大厅阶级 | 取各小队阶级的中位数。 |
+| Match Type | 比赛类型 | 排位界面区分特殊对局。 |
+| Waiting for Players | 等待玩家 | 开局前显示对局类型的界面。 |
+| Match Distribution | 比赛分布 | 排位界面可译“段位分布图”。 |
 
 ## 1. 游戏、版本与模式
 
@@ -119,8 +272,8 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 | care package | 照护舱／空投补给 | 空投 | 含高阶物资或空投武器。 |
 | supply drop | 空投补给 | 空投 | 与照护舱常混用。 |
 | supply bin | 补给箱 | 箱子、白箱 | 普通战利品容器。 |
-| extended supply bin | 扩展补给箱 | 蓝箱 | 支援英雄可开额外隔层。 |
-| weapon supply bin | 武器补给箱 | 红箱、武器箱 | 突击英雄可开秘密隔层。 |
+| extended supply bin | 扩展补给箱 | 蓝箱 | 旧版支援英雄可开额外隔层，赛季 30 移除。 |
+| weapon supply bin | 武器补给箱 | 红箱、武器箱 | 旧版突击英雄可开秘密隔层，赛季 30 移除。 |
 | loot | 战利品／搜刮 | 物资、舔包、搜东西 | 作动词时按对象翻译。 |
 | loot pool | 战利品池 | 物资池 | 当前可生成的物品集合。 |
 | floor loot | 地面战利品 | 地板枪、地面物资 | 与空投或制造器物品相对。 |
@@ -443,7 +596,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 |---|---|---|---|
 | Bloodhound | 寻血猎犬 | 狗、血犬、BH | 侦察。 |
 | Gibraltar | 直布罗陀 | 胖子、Gibby、直布 | 支援。 |
-| Lifeline | 命脉 | 奶妈、LL | 支援。 |
+| Lifeline | 命脉 | 生命线、奶妈、LL | 支援。 |
 | Pathfinder | 探路者 | 机器人、小路、Path | 散兵。 |
 | Wraith | 恶灵 | 女鬼、Wraith | 散兵。 |
 | Bangalore | 班加罗尔 | 烟妹、邦加、Bango | 突击。 |
@@ -476,7 +629,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 |---|---|---|---|
 | Tracker | 追踪器 | 脚印、狗被动 | 寻血猎犬被动。 |
 | Eye of the Allfather | 上帝之眼 | 狗 Q、扫描 | 寻血猎犬战术。 |
-| Beast of the Hunt | 狩猎野兽 | 狗大、红眼 | 寻血猎犬绝招。 |
+| Beast of the Hunt | 狩猎野兽 | 狗大、红眼 | 赛季 29 及以前的寻血猎犬绝招。赛季 30 起见 Allfather’s Cloak。 |
 | Gun Shield | 枪盾 | 手盾 | 直布罗陀被动。 |
 | Dome of Protection | 防护穹顶 | 泡泡、罩子 | 直布罗陀战术。 |
 | Defensive Bombardment | 防御性轰炸 | 轰炸、胖子大 | 直布罗陀绝招。 |
@@ -575,7 +728,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 | Pistol | 手枪 | 小手枪 | — |
 | HAVOC Rifle | 哈沃克步枪 | 哈沃克、哈啵 | 能量突击步枪。 |
 | VK-47 Flatline | VK-47 平行步枪 | 平行、Flatline | 重型突击步枪。 |
-| Hemlok Breach AR | 赫姆洛克击破突击步枪 | 汗洛、赫姆洛克 | 赛季 29 现行名称；旧称 Hemlok Burst AR。 |
+| Hemlok Breach AR | 赫姆洛克击破突击步枪 | 汗洛、赫姆洛克 | 赛季 29–30 用名。赛季 31 恢复 Hemlok Burst AR。 |
 | R-301 Carbine | R-301 卡宾枪 | 301 | 轻型突击步枪。 |
 | Nemesis Burst AR | 复仇女神连发突击步枪 | Nemesis、复仇女神 | 能量突击步枪。 |
 | Alternator SMG | 转换者冲锋枪 | 小电冲、Alternator | 轻型冲锋枪。 |
@@ -618,7 +771,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 |---|---|---|---|
 | Light Rounds | 轻型弹药 | 轻弹 | — |
 | Heavy Rounds | 重型弹药 | 重弹 | — |
-| Energy Ammo | 能量弹药 | 能量弹 | — |
+| Energy Ammo | 能量弹药 | 能量弹 | 赛季 30 起取消地面能量弹药盒，改为自动补充储备。 |
 | Shotgun Shells | 霰弹枪弹药 | 喷子弹 | — |
 | Sniper Ammo | 狙击弹药 | 狙击弹 | — |
 | Arrows | 箭矢 | 弓箭 | 波塞克相关。 |
@@ -757,7 +910,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 | ranked reset | 排位重置 | 掉段、赛季重置 | — |
 | seeding | 定级 | 种子排位、定段 | 重置后的初始安排。 |
 | ladder | 天梯 | 排行榜、梯子 | — |
-| Ranked Ladder | 排位天梯 | 限时天梯 | 赛季 29 的周末竞争活动。 |
+| Ranked Ladder | 排位天梯 | 限时天梯 | 限时天梯活动，赛季 31 仍有多轮。 |
 | Rookie | 菜鸟 | 新秀、菜鸟 | 排位等级。 |
 | Bronze | 青铜 | 青铜 | — |
 | Silver | 白银 | 白银 | — |
@@ -984,7 +1137,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 | Olympus · Velvet Oasis | 丝绒绿洲 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/Olympus?oldid=102937)<br>[EA: Olympus map (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-7-olympus) |
 | World's Edge · Rampart's Big Maude | 蕾帕特的大莫德仓库 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Arsenal season game updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/arsenal-season-game-updates) |
 | World's Edge · Bloodhound's Trials | 寻血犬试炼 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: The Old Ways (Traditional Chinese)](https://www.ea.com/zh-tw/news/the-old-ways) |
-| World's Edge · Climatizer | 气候仪 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Emergence World's Edge map update (Traditional Chinese)](https://www.ea.com/zh-tw/news/emergence-worlds-edge-map-update) |
+| World's Edge · Climatizer | 气候仪 | — | 官方中文或官方繁中转简体；赛季 30 前的旧称，见 The Dam；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Emergence World's Edge map update (Traditional Chinese)](https://www.ea.com/zh-tw/news/emergence-worlds-edge-map-update) |
 | World's Edge · Countdown | 倒数 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · Fragment East | 破碎东方 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Emergence World's Edge map update (Traditional Chinese)](https://www.ea.com/zh-tw/news/emergence-worlds-edge-map-update) |
 | World's Edge · Harvester | 采集者 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Arsenal season game updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/arsenal-season-game-updates) |
@@ -998,19 +1151,19 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 | World's Edge · Staging | 准备中 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · Skyhook | 天钩 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · Stacks | 堆叠 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Arsenal season game updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/arsenal-season-game-updates) |
-| World's Edge · Survey Camp | 侦察营 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
+| World's Edge · Survey Camp | 侦察营 | — | 官方中文或官方繁中转简体；赛季 30 起由 War Camp 取代；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · Thermal Station | 热能站 | 热能站 | 字幕建议译名（非官方）；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>未找到公开的官方中文来源 |
 | World's Edge · The Dome | 圆顶 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · The Epicenter | 震中 | 震中 | 字幕建议译名（非官方）；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>未找到公开的官方中文来源 |
 | World's Edge · The Geyser | 喷泉 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
-| World's Edge · The Tree | 神木 | — | 官方中文或官方繁中转简体；现行地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
+| World's Edge · The Tree | 神木 | — | 官方中文或官方繁中转简体；赛季 30 起由 Tree Settlement 取代；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · Capitol City | 首都 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Genesis update patch notes (Traditional Chinese)](https://www.ea.com/zh-tw/news/genesis-update-patch-notes)<br>EA 中文改版资讯将复原后的区域称为“原始首都”。 |
 | World's Edge · Drill Site | 开凿地点 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · Fragment West | 破碎西方 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Emergence World's Edge map update (Traditional Chinese)](https://www.ea.com/zh-tw/news/emergence-worlds-edge-map-update) |
 | World's Edge · Fuel Depot | 燃料库 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Genesis update patch notes (Traditional Chinese)](https://www.ea.com/zh-tw/news/genesis-update-patch-notes) |
 | World's Edge · Lava City | 岩浆市 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Arsenal season game updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/arsenal-season-game-updates) |
 | World's Edge · Refinery | 精炼厂 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Emergence World's Edge map update (Traditional Chinese)](https://www.ea.com/zh-tw/news/emergence-worlds-edge-map-update) |
-| World's Edge · Sorting Factory | 分类工厂 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
+| World's Edge · Sorting Factory | 分类工厂 | — | 官方中文或官方繁中转简体；赛季 30 回归；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Season 6 map updates (Traditional Chinese)](https://www.ea.com/zh-tw/news/season-6-map-updates) |
 | World's Edge · The Train Yard | 铁路调车场 | — | 官方中文或官方繁中转简体；历史地点；[Fandom 地点清单](https://apexlegends.fandom.com/wiki/World's_Edge?oldid=102939)<br>[EA: Emergence World's Edge map update (Traditional Chinese)](https://www.ea.com/zh-tw/news/emergence-worlds-edge-map-update) |
 
 ### 后续官方地图更新 POI
@@ -1374,11 +1527,11 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 | multiple Void Nexuses | 多个虚空枢纽 | 多回传点、变幻多大招 | 变幻曾可同时维持多个虚空枢纽的历史能力状态；技能名沿用表内 `Void Nexus → 虚空枢纽`。描述性译名（非官方）。 |
 | Ash double charges | 艾许双充能技能 | 双 Q 双大、两次冲刺 | 艾许曾可储存两次相关技能充能的历史能力状态；英雄名统一写“艾许”。描述性译名（非官方）。 |
 | Death Totem | 死亡图腾 | 图腾、亡灵大 | 亡灵旧版绝招；与 `Respawn Beacon` 的“重生”不同。 |
-| Silence | 沉默 | 禁技能、亡灵 Q | 亡灵旧版战术技能及其禁用技能效果。 |
+| Silence | 沉默 | 禁技能、亡灵 Q | 亡灵旧版战术技能，也指赛季 31 的三级升级。 |
 | Revtane | 亡灵—动力小子组合 | 亡灵跳板流、亡灵快攻 | `Revenant + Octane` 的社区缩写，常指死亡图腾配合跳板强冲；无官方中文专名。 |
 | fast heal | 快速治疗 | 快速打药、快疗 | 旧版金色护甲加快治疗与护盾消耗品使用速度的效果。 |
 | Gold Knockdown Shield | 金色击倒护盾 | 金盾、金色倒地盾 | 历史版本曾提供自我急救；不要把 `self-revive` 译成淘汰后的“重生”。 |
-| Lifeline revive shield | 生命线急救护盾 | 复活盾、扶人盾 | 生命线历史版本救起队友时的护盾。EA 中文技能指南使用“急救护盾”。参考 [EA 英雄技能指南](https://help.ea.com/zh-hant/articles/apex-legends/abilities/)。 |
+| Lifeline revive shield | 命脉急救护盾 | 复活盾、扶人盾 | 旧版救援效果，赛季 31 作为三级升级回归。EA 中文技能指南使用“急救护盾”。参考 [EA 英雄技能指南](https://help.ea.com/zh-hant/articles/apex-legends/abilities/)。 |
 | Wraith instant phase | 恶灵瞬发“踏入虚空” | 瞬发相位、秒 Q | 恶灵旧版战术技能几乎没有启动前摇。描述性译名（非官方）；技能名沿用表内 `Into the Void → 踏入虚空`。 |
 | Solos | 单人模式 | 单排模式、solo | 没有队友的大逃杀限时模式；不要与 `solo queue`（单人排队但仍会匹配队友）混淆。EA 中文资料采用“单人模式”。参考 [EA《昔日之道》改版资讯](https://www.ea.com/zh-tw/news/old-ways-patch-notes)。 |
 
@@ -1451,7 +1604,7 @@ source_scope: Apex Legends 国际版本，赛季 29（超频风暴）
 
 ## 待维护项
 
-- 赛季 30 预计包含英雄重做，赛季 32 预计包含新英雄与职业系统调整；届时需复核英雄职业和技能名。
+- 翻译旧录像时，按录像所属赛季核对英雄技能，尤其是寻血猎犬的绝招。
 - 锁定辅助手段、照护舱轮替、黄金武器、地图轮替和排位规则每个分赛都可能变化。
 - 身法技术持续出现新组合；新增玩家命名的 strafe 时，应先确认它是否是独立机制，而不是既有 lurch 组合的新名字。
 - 若能直接取得国际版游戏简中语言文件，应以语言文件覆盖本文中标注“官方繁中转简体”或“字幕建议译名”的条目。

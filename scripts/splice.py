@@ -8,18 +8,28 @@ with stream copy. Typical cost: about 15 seconds.
 
 Run:
   python splice.py current.mp4 source.mp4 new_sub.srt out.mp4 \
-      --font <ttf> --change-from 310.0 --change-to 316.0 \
-      --duration 1354.351 [--chapters c.json] [--avoid a.json] [--bottom 940]
+      --change-from 310.0 --change-to 316.0
 
 out.mp4 may be the same path as current.mp4; the result is written beside it and
 only moved into place once it has been checked.
 
-The window's overlay is rebuilt from scratch by build_overlay.py, so it must get
-every placement flag the full build got: --bottom, --size, --chapter-bottom,
---chapter-size, --variation, and the same --chapters and --avoid. A flag left out
-falls back to build_overlay.py's default, and the re-encoded window then puts its
-captions somewhere other than the rest of the video - at y=975 instead of 940,
-say, on top of a StarCraft observer's scoreboard.
+The window's overlay is rebuilt from scratch by build_overlay.py, so it has to be
+drawn with exactly what the full build was drawn with: font, sizes, --bottom,
+chapters, avoid ranges, and the encoder's --crf and --preset. Those are read from
+the build.json that the full build left in its overlay folder. It is looked for
+in the folders next to the source, the SRT and the current file; --build names it
+when there is more than one. A flag given here still wins over the file.
+
+A video built before build.json existed has none. Then every flag the full build
+got must be given by hand - --font, --bottom, --size, --orig-size, --orig-font,
+--chapter-bottom, --chapter-size, --variation, --chapters, --avoid, --preset -
+and one left out falls back to its default: the window's captions land at y=975
+instead of 940, say, on top of a StarCraft observer's scoreboard.
+
+The SRT has to be the same kind the video was built from. A video with Chinese
+captions only, spliced with an SRT that carries the original line too, would come
+back bilingual in that one window; with a build.json to compare against, that is
+refused.
 
 The cut is done in packets, not seconds. `-t`/`-ss` with `-c copy` cut on the
 decode timestamp, and with B-frames the keyframe's DTS is two frames before its
@@ -43,10 +53,11 @@ over: same frame count, head and tail packets identical, every frame on its
 original timestamp, DTS strictly increasing, audio packets identical. Run
 verify.py afterwards as well (see references/pipeline.md).
 """
-import argparse, atexit, math, os, shutil, subprocess, sys, tempfile
+import argparse, atexit, glob, json, math, os, shutil, subprocess, sys, tempfile
 from fractions import Fraction
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+BUILD = "build.json"
 # conda's ffmpeg 4.3.2 renices itself to 19 under x264 - see references/pipeline.md
 FFMPEG = "/opt/homebrew/bin/ffmpeg" if os.path.exists("/opt/homebrew/bin/ffmpeg") else "ffmpeg"
 
@@ -112,6 +123,39 @@ def quote(path):
     return "'" + os.path.abspath(path).replace("'", "'\\''") + "'"
 
 
+def find_build(named, current, *near):
+    """Path of the full build's build.json, or None if there is none to be found."""
+    if named:
+        p = os.path.join(named, BUILD) if os.path.isdir(named) else named
+        if not os.path.exists(p):
+            sys.exit(f"--build: {p} not found")
+        return p
+    found = {}
+    for f in (current, *near):
+        d = os.path.dirname(os.path.abspath(f))
+        for p in (os.path.join(d, BUILD),
+                  *sorted(glob.glob(os.path.join(glob.escape(d), "*", BUILD)))):
+            if os.path.exists(p):
+                found.setdefault(os.path.realpath(p), p)
+    found = list(found.values())
+    if len(found) > 1:
+        # the one whose encode produced this very file; failing that (the file was
+        # renamed since), the only one that was ever encoded from at all
+        enc = {p: json.load(open(p, encoding="utf-8")).get("encode") for p in found}
+        mine = [p for p in found if (enc[p] or {}).get("out") == os.path.realpath(current)]
+        mine = mine or [p for p in found if enc[p]]
+        if len(mine) != 1:
+            sys.exit("more than one build.json here - say which with --build:\n  "
+                     + "\n  ".join(found))
+        found = mine
+    return found[0] if found else None
+
+
+def srt_is_bilingual(path):
+    blocks = open(path, encoding="utf-8").read().strip().split("\n\n")
+    return any(len(b.split("\n")) > 3 for b in blocks)
+
+
 def check(out, current, cur_v, i1, i2, window, ffprobe, exact=True):
     """List what differs between the spliced file and the current one. Empty = good.
 
@@ -144,23 +188,61 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("current"); ap.add_argument("source")
     ap.add_argument("srt"); ap.add_argument("out")
-    ap.add_argument("--font", required=True)
     ap.add_argument("--change-from", type=float, required=True)
     ap.add_argument("--change-to", type=float, required=True)
-    ap.add_argument("--duration", type=float, required=True)
+    ap.add_argument("--build", default=None,
+                    help="the full build's build.json, or the overlay folder holding it; "
+                         "default: looked for next to the source, the SRT and the current file")
     ap.add_argument("--fps", default=None, help="default: the current file's own rate")
-    ap.add_argument("--crf", type=int, default=20)
-    ap.add_argument("--preset", default="fast")
+    ap.add_argument("--duration", type=float, default=None,
+                    help="not used; accepted so older command lines still run")
+    # Everything below defaults to what build.json says. Give one only to override
+    # it, or when the video predates build.json and there is nothing to read.
+    ap.add_argument("--font", default=None)
+    ap.add_argument("--crf", type=int, default=None)
+    ap.add_argument("--preset", default=None)
     ap.add_argument("--chapters", default=None)
     ap.add_argument("--avoid", default=None)
     ap.add_argument("--variation", default=None)
-    # placement, passed on to build_overlay.py - give the values the full build used
     ap.add_argument("--size", type=int, default=None)
+    ap.add_argument("--orig-size", type=int, default=None)
+    ap.add_argument("--orig-font", default=None)
+    ap.add_argument("--orig-font-index", type=int, default=None)
     ap.add_argument("--chapter-size", type=int, default=None)
     ap.add_argument("--bottom", type=int, default=None)
     ap.add_argument("--chapter-bottom", type=int, default=None)
     ap.add_argument("--ffmpeg", default=FFMPEG)
     a = ap.parse_args()
+
+    where = find_build(a.build, a.current, a.source, a.srt)
+    build = json.load(open(where, encoding="utf-8")) if where else {}
+    enc = build.get("encode") or {}
+    keys = ("font", "variation", "size", "orig_size", "orig_font", "orig_font_index",
+            "chapter_size", "bottom", "chapter_bottom", "chapters", "avoid")
+    use = {k: getattr(a, k) if getattr(a, k) is not None else build.get(k) for k in keys}
+    crf = a.crf if a.crf is not None else enc.get("crf", 20)
+    preset = a.preset or enc.get("preset", "fast")
+    if where:
+        print(f"settings from {where}")
+    else:
+        print("no build.json found - using the flags given and defaults for the rest.\n"
+              "  If the full build had any placement flag, it must be given here too.")
+    if not use["font"]:
+        sys.exit("--font is needed: there is no build.json to take it from")
+    for k in ("font", "orig_font", "chapters", "avoid"):
+        if use[k] and not os.path.exists(use[k]):
+            sys.exit(f"{k}: {use[k]} (from {'the command line' if getattr(a, k) else where}) "
+                     f"no longer exists")
+    print("  " + "  ".join(f"{k}={os.path.basename(str(v)) if k in ('font', 'orig_font', 'chapters', 'avoid') else v}"
+                           for k, v in use.items() if v is not None)
+          + f"  crf={crf}  preset={preset}")
+    if "bilingual" in build and srt_is_bilingual(a.srt) != build["bilingual"]:
+        was, now = (("Chinese + original", "Chinese only") if build["bilingual"]
+                    else ("Chinese only", "Chinese + original"))
+        sys.exit(f"this video was built with {was} captions and {a.srt} is {now}: the "
+                 f"spliced window would not match the rest. Splice with the same kind of "
+                 f"SRT; changing kind needs a full burn_in.py.")
+
     ffprobe = ffprobe_for(a.ffmpeg)
     fps = Fraction(a.fps or probe(a.current, "v:0", "stream=r_frame_rate", ffprobe))
     tb = Fraction(probe(a.current, "v:0", "stream=time_base", ffprobe))
@@ -194,14 +276,10 @@ def main():
 
     ovdir = os.path.join(tmp, "ov")
     cmd = [sys.executable, os.path.join(HERE, "build_overlay.py"), a.srt, ovdir,
-           "--font", a.font, "--duration", str(a.duration),
            "--start", f"{head_end:.6f}", "--end", f"{mid_end:.6f}"]
-    if a.chapters: cmd += ["--chapters", a.chapters]
-    if a.avoid:    cmd += ["--avoid", a.avoid]
-    if a.variation: cmd += ["--variation", a.variation]
-    for flag, val in (("--size", a.size), ("--chapter-size", a.chapter_size),
-                      ("--bottom", a.bottom), ("--chapter-bottom", a.chapter_bottom)):
-        if val is not None: cmd += [flag, str(val)]
+    for k, v in use.items():
+        if v is not None:
+            cmd += ["--" + k.replace("_", "-"), str(v)]
     r = subprocess.run(cmd, capture_output=True, text=True)
     print(r.stdout)
     if r.returncode != 0:
@@ -220,7 +298,7 @@ def main():
          f"[0:v]setpts=PTS-STARTPTS[m];[1:v]format=yuva420p,fps={fps}[ov];"
          f"[m][ov]overlay=0:0:eof_action=pass[v]",
          "-map", "[v]", "-frames:v", str(mf),
-         "-c:v", "libx264", "-crf", str(a.crf), "-preset", a.preset,
+         "-c:v", "libx264", "-crf", str(crf), "-preset", preset,
          "-pix_fmt", "yuv420p", *timescale, mid, "-y"])
 
     mk = packets(mid, "v:0", ffprobe)

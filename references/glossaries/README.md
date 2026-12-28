@@ -11,7 +11,7 @@ short and it is where the per-game conventions live — which names stay in
 English, which official translation to prefer, which two words must never be
 conflated.
 
-Do not read a whole glossary. `warframe.md` alone is 3,800 rows. Read the
+Do not read a whole glossary. `warframe.md` alone is over 4,000 rows. Read the
 principles section, then the sections the video actually touches, then grep for
 individual terms as they come up:
 
@@ -23,8 +23,8 @@ grep -n "tap-strafe" references/glossaries/apex.md
 
 | Game | File | Rows | Scope as written | Last verified |
 |---|---|---|---|---|
-| Apex Legends | `apex.md` | 1,222 | 国际版，赛季 29「超频风暴」 | 2026-09-24 |
-| Warframe | `warframe.md` | 3,844 | 国际服，更新 43 | 2026-07-28 |
+| Apex Legends | `apex.md` | 1,330 | 国际版，补充至赛季 31「破译天机」 | 2026-12-17 |
+| Warframe | `warframe.md` | 4,200 | 国际服，补充至更新 45《Tau》 | 2026-12-17 |
 | osu! | `osu.md` | 429 | 四个模式 + lazer/stable | 2026-07-26 |
 | Minecraft 速通 / MCSR | `minecraft-mcsr.md` | 358 | 1.16.1 RSG + MCSR Ranked | 2026-09-21 |
 | StarCraft / 星际争霸 | `starcraft.md` | 761 | 星际2 虚空之遗天梯（5.0 版本线）+ 母巢之战 | 2026-09-22 |
@@ -39,10 +39,12 @@ that matters most; it is also the one auto-captions destroy. Add §5 for hero an
 ability names, §6 for weapons and attachments, §10 for map POI names (all 128 HUD
 locations have settled Simplified names — do not invent one), §12 for the
 misreading list.
+Check 赛季 30–31 新词与旧版辨义 for map changes, upgrades, Strongholds and Ranked.
 
 **`warframe.md`** — the three index sections at the end (§30 MOD, §31 武器, §32
 灵化) are lookup tables, not reading material; grep them. For a build or farming
-video read §5 MOD/配装, §7 货币资源, §8 任务类型. For lore or update coverage read
+video read §5 MOD/配装, §7 货币资源, §8 任务类型. For Narin and Tau, start with
+更新 44–45 新词与辨义 and search its subsections for 熔城前注, 佩里塔, 配装 or 冰封羁绊. For lore or update coverage read
 §13 阵营敌人, §20 Warframe: 1999. §26 国服名称混用警示 matters whenever the video
 might touch the Tencent build — 国际服 and 国服 have entirely different Warframe
 names and mixing them is the signature mistake.
