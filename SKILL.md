@@ -1,6 +1,6 @@
 ---
 name: video-chinese-subtitles
-description: Translate video links and local files into Simplified Chinese subtitles (中文字幕), create bilingual captions (双语字幕), fix or restyle subtitles, burn captions into MP4, and deliver SRT, translated title and description, and cover. Use for gaming including Apex Legends, Warframe, osu!, MCSR, StarCraft, CS2, ARC Raiders and Dead by Daylight, or general videos.
+description: Translate video links and local files into Simplified Chinese subtitles (中文字幕), create bilingual captions (双语字幕), fix or restyle subtitles, burn captions into MP4, and deliver SRT, translated title and description, and cover. Use for general videos and gaming captions with official Simplified Chinese names and player slang for 74 games, including Apex Legends, Warframe, osu!, MCSR, StarCraft, CS2, ARC Raiders, Dead by Daylight, VALORANT, League of Legends, Dota 2, Overwatch, FFXIV, Elden Ring and Arknights.
 ---
 
 # 视频中文字幕 — translate and burn in
@@ -109,16 +109,24 @@ ffprobe -v error -show_entries format=duration -show_entries stream=codec_type,c
 
 Either way, note duration and frame count exactly — later steps depend on them.
 
-Then work out what the video is about and read `references/glossaries/README.md`,
-which routes to the right file and says which of its sections to read. Read the
-matched glossary's `字幕使用原则` section in full before translating — it is short,
-and it is where the conventions for that game live.
+For game footage, use the [glossary index](references/glossaries/README.md)
+to match the title, Chinese alias or acronym to one of the 74 games. Check the
+mode, server and version against the footage. For a compilation, switch
+glossaries when the game changes. Confirm short aliases like TC, D2 or OP in
+context. A single abbreviation cannot identify the game.
 
-Bundled: Apex Legends, Warframe, osu!, Minecraft 速通/MCSR, StarCraft 星际争霸,
-Counter-Strike 反恐精英, ARC Raiders, Dead by Daylight 黎明杀机. They are keyed
-on the English term. For a video in another language they still settle the
-Chinese side — which official name, which jargon stays in English — once you
-know which English term the speaker's word corresponds to.
+Read the game’s usage rules and translation traps first (`字幕使用原则` and
+`最容易误译的词` in the newer files). Search its tables for individual names, including
+`名称速查` where present. For other languages, identify the equivalent
+English game term before lookup.
+
+Use the verified Simplified Chinese name for guides, menu actions and first
+mentions. Use the community column for natural team chat and commentary.
+Keep English labels that players use verbatim. The source notes distinguish
+publisher wording, transcribed localization, player translations and spoken
+shortcuts. A translated store page alone cannot establish a Chinese client.
+If a term is missing or conflicts with the edition on screen, apply the same
+verification and handoff rules as for a video without a glossary.
 
 **If there is no glossary for this video, that is the normal case.** Translate
 against verifiable official Simplified names, keep a list of the terms you had to
