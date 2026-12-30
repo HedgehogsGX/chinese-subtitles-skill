@@ -16,13 +16,11 @@ glossary.
   best caption track in the language the video is spoken in, the title, the
   description and the cover. English is the common case; Japanese, Korean and
   others work too. A local file works too.
-- Translates against a bundled per-game EN→中文 glossary — **Apex Legends**
-  (1,330 rows), **Warframe** (4,200), **osu!** (429), **Minecraft 速通/MCSR**
-  (358), **StarCraft 星际争霸** (761), **Counter-Strike 反恐精英** (884, with
-  callouts for every Active Duty map), **ARC Raiders** (1,226, through the 2.0
-  update, with official map locations), **Dead by Daylight 黎明杀机** (1,730, every
-  killer, survivor and perk through 10.2.2) — each with its own 字幕使用原则 conventions for which jargon stays
-  in English and which official Simplified name to use
+- Uses [74 game glossaries](references/glossaries/README.md) for official
+  Simplified Chinese names, localizations and common player slang. Search by
+  game, Chinese alias or acronym. Each glossary gives guidance for that game,
+  with sources and version notes. Thirteen include expanded lookup tables for
+  names such as characters, equipment, cards, abilities or locations.
 - Handles video with no glossary too: talks, vlogs, tutorials, other games. It
   translates against verifiable official names and hands back the list of terms
   it had to settle, which is the seed of the next glossary
@@ -72,14 +70,7 @@ skill triggers on its own.
 SKILL.md                         workflow and the settled style rules
 references/glossaries/
   README.md                      which glossary to read, and which of its sections
-  apex.md                        Apex Legends, S29
-  warframe.md                    Warframe, 国际服 update 43
-  osu.md                         osu! — standard, mania, taiko, catch
-  minecraft-mcsr.md              Minecraft 速通 1.16.1 RSG + MCSR Ranked
-  starcraft.md                   星际争霸 — SC2 虚空之遗 ladder + Brood War
-  counter-strike.md              反恐精英 — CS2, per-map callouts, 国服 differences
-  arc-raiders.md                 ARC Raiders — client strings through 2.0, map locations
-  dead-by-daylight.md            黎明杀机 — client strings + official patch notes, 10.2.2
+  <game>.md                      one file per game, with per-game usage rules
 references/pipeline.md           known traps: downloads, drift, splice arithmetic, term splitting
 assets/NotoSansSC-Bold.ttf       思源黑体 Bold (static instance)
 scripts/
@@ -97,11 +88,9 @@ scripts/
 
 ## Adding a glossary
 
-Drop a `<game>.md` file in `references/glossaries/` and add a row to the table in
-its README. The existing ones share a shape — a `字幕使用原则` section, term tables
-with **英文或缩写 | 字幕首选 | 中文社区常见说法 | 说明**, and a 最容易误译的词 list —
-and that shape is what makes them usable while translating rather than only as
-reading. `references/glossaries/README.md` has the full convention.
+Follow the [glossary conventions](references/glossaries/README.md#adding-a-glossary).
+Keep publisher terminology, community usage and edition notes distinguishable.
+Add the file to the index so the translator can find it.
 
 ## Using the scripts directly
 
